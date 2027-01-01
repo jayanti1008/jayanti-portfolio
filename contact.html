@@ -1,0 +1,1424 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contact | Jayanti</title>
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --cream: #f4ecdf;
+            --cream-dark: #e9dccb;
+            --burgundy: #641d2d;
+            --burgundy-dark: #45121f;
+            --brown: #241c19;
+            --brown-light: #665850;
+            --line: #b9a99a;
+            --white: #fffaf3;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background: var(--cream);
+            color: var(--brown);
+            font-family: Arial, Helvetica, sans-serif;
+            overflow-x: hidden;
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        img {
+            max-width: 100%;
+            display: block;
+        }
+
+
+        /* =========================
+           HEADER
+        ========================== */
+
+        header {
+            width: 100%;
+            padding: 28px 5vw;
+
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+
+            border-bottom: 1px solid var(--line);
+
+            position: relative;
+            z-index: 10;
+        }
+
+        .logo {
+            font-family: Georgia, "Times New Roman", serif;
+            font-size: 27px;
+            font-weight: bold;
+            letter-spacing: -1px;
+            color: var(--burgundy);
+        }
+
+        nav {
+            display: flex;
+            align-items: center;
+            gap: 28px;
+        }
+
+        nav a {
+            font-size: 12px;
+            font-weight: bold;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+
+            position: relative;
+
+            transition: color 0.3s ease;
+        }
+
+        nav a::after {
+            content: "";
+
+            position: absolute;
+            left: 0;
+            bottom: -7px;
+
+            width: 0;
+            height: 2px;
+
+            background: var(--burgundy);
+
+            transition: width 0.3s ease;
+        }
+
+        nav a:hover {
+            color: var(--burgundy);
+        }
+
+        nav a:hover::after {
+            width: 100%;
+        }
+
+
+        /* =========================
+           HERO
+        ========================== */
+
+        .hero {
+            min-height: 78vh;
+
+            padding: 80px 5vw 70px;
+
+            display: grid;
+
+            grid-template-columns:
+                minmax(0, 1fr)
+                minmax(320px, 0.75fr);
+
+            align-items: center;
+
+            gap: 60px;
+
+            border-bottom: 1px solid var(--line);
+        }
+
+        .hero-left {
+            min-width: 0;
+        }
+
+        .hero-number {
+            font-size: 12px;
+            font-weight: bold;
+            letter-spacing: 3px;
+
+            color: var(--burgundy);
+
+            margin-bottom: 25px;
+        }
+
+        .hero h1 {
+            font-family: Georgia, "Times New Roman", serif;
+
+            font-size: clamp(55px, 8vw, 130px);
+
+            line-height: 0.82;
+
+            letter-spacing: -6px;
+
+            color: var(--burgundy);
+
+            max-width: 100%;
+        }
+
+        .hero h1 span {
+            display: block;
+
+            margin-left: 10%;
+
+            color: var(--brown);
+        }
+
+        .hero-description {
+            max-width: 520px;
+
+            margin: 50px 0 0 10%;
+
+            font-size: 15px;
+
+            line-height: 1.8;
+
+            color: var(--brown-light);
+        }
+
+
+        /* =========================
+           HERO SIDE
+        ========================== */
+
+        .hero-side {
+            width: 100%;
+            min-width: 0;
+
+            min-height: 430px;
+
+            background: var(--burgundy);
+
+            color: var(--white);
+
+            padding: 45px;
+
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+
+            position: relative;
+
+            overflow: hidden;
+        }
+
+        .hero-side::before {
+            content: "@";
+
+            position: absolute;
+
+            right: -20px;
+            top: -65px;
+
+            font-family: Georgia, "Times New Roman", serif;
+
+            font-size: 250px;
+
+            line-height: 1;
+
+            opacity: 0.08;
+        }
+
+        .hero-side-label {
+            font-size: 11px;
+
+            letter-spacing: 3px;
+
+            font-weight: bold;
+
+            position: relative;
+
+            z-index: 2;
+        }
+
+        .hero-side h2 {
+            font-family: Georgia, "Times New Roman", serif;
+
+            font-size: clamp(42px, 4.2vw, 58px);
+
+            line-height: 0.92;
+
+            letter-spacing: -2px;
+
+            position: relative;
+
+            z-index: 2;
+
+            max-width: 100%;
+
+            overflow-wrap: break-word;
+        }
+
+        .hero-side p {
+            max-width: 370px;
+
+            font-size: 14px;
+
+            line-height: 1.7;
+
+            opacity: 0.85;
+
+            position: relative;
+
+            z-index: 2;
+        }
+
+
+        /* =========================
+           CONTACT INFORMATION
+        ========================== */
+
+        .contact-section {
+            padding: 90px 5vw;
+        }
+
+        .section-label {
+            font-size: 11px;
+
+            font-weight: bold;
+
+            letter-spacing: 3px;
+
+            color: var(--burgundy);
+
+            margin-bottom: 45px;
+        }
+
+        .contact-grid {
+            display: grid;
+
+            grid-template-columns: 1fr 1fr;
+
+            gap: 20px;
+        }
+
+        .contact-item {
+            min-height: 180px;
+
+            background: var(--cream-dark);
+
+            padding: 30px;
+
+            border: 1px solid transparent;
+
+            position: relative;
+
+            overflow: hidden;
+
+            transition:
+                transform 0.3s ease,
+                background 0.3s ease,
+                color 0.3s ease,
+                border-color 0.3s ease;
+        }
+
+        .contact-item::before {
+            content: "";
+
+            position: absolute;
+
+            left: 0;
+            bottom: 0;
+
+            width: 100%;
+            height: 5px;
+
+            background: var(--burgundy);
+
+            transform: scaleX(0);
+
+            transform-origin: left;
+
+            transition: transform 0.3s ease;
+        }
+
+        .contact-item:hover {
+            transform: translateY(-7px);
+
+            background: var(--burgundy);
+
+            color: var(--white);
+
+            border-color: var(--burgundy);
+        }
+
+        .contact-item:hover::before {
+            transform: scaleX(1);
+        }
+
+        .contact-number {
+            font-size: 10px;
+
+            letter-spacing: 2px;
+
+            font-weight: bold;
+
+            color: var(--burgundy);
+
+            margin-bottom: 30px;
+
+            transition: color 0.3s ease;
+        }
+
+        .contact-item:hover .contact-number {
+            color: var(--white);
+        }
+
+        .contact-type {
+            font-size: 11px;
+
+            font-weight: bold;
+
+            letter-spacing: 2px;
+
+            text-transform: uppercase;
+
+            margin-bottom: 10px;
+        }
+
+        .contact-value {
+            font-family: Georgia, "Times New Roman", serif;
+
+            font-size: clamp(22px, 2.5vw, 34px);
+
+            line-height: 1.05;
+
+            word-break: break-word;
+        }
+
+        .contact-item {
+            cursor: pointer;
+        }
+
+
+        /* =========================
+           SOCIAL LINKS
+        ========================== */
+
+        .social-section {
+            padding: 20px 5vw 100px;
+        }
+
+        .social-title {
+            font-family: Georgia, "Times New Roman", serif;
+
+            font-size: clamp(45px, 6vw, 80px);
+
+            line-height: 0.9;
+
+            font-weight: normal;
+
+            margin-bottom: 50px;
+        }
+
+        .social-title span {
+            color: var(--burgundy);
+        }
+
+        .social-list {
+            border-top: 1px solid var(--line);
+        }
+
+        .social-link {
+            display: flex;
+
+            justify-content: space-between;
+
+            align-items: center;
+
+            padding: 25px 10px;
+
+            border-bottom: 1px solid var(--line);
+
+            transition:
+                padding 0.3s ease,
+                background 0.3s ease,
+                color 0.3s ease;
+        }
+
+        .social-link:hover {
+            padding-left: 25px;
+            padding-right: 25px;
+
+            background: var(--burgundy);
+
+            color: var(--white);
+        }
+
+        .social-name {
+            display: flex;
+
+            align-items: center;
+
+            gap: 20px;
+        }
+
+        .social-number {
+            font-size: 10px;
+
+            letter-spacing: 2px;
+
+            font-weight: bold;
+
+            color: var(--burgundy);
+
+            transition: color 0.3s ease;
+        }
+
+        .social-link:hover .social-number {
+            color: var(--white);
+        }
+
+        .social-name strong {
+            font-family: Georgia, "Times New Roman", serif;
+
+            font-size: clamp(25px, 3vw, 42px);
+
+            font-weight: normal;
+        }
+
+        .social-arrow {
+            font-size: 22px;
+        }
+
+
+        /* =========================
+           QR CODES
+        ========================== */
+
+        .qr-section {
+            padding: 100px 5vw;
+
+            background: var(--cream-dark);
+
+            border-top: 1px solid var(--line);
+
+            border-bottom: 1px solid var(--line);
+        }
+
+        .qr-heading {
+            display: grid;
+
+            grid-template-columns: 0.7fr 1.3fr;
+
+            gap: 70px;
+
+            margin-bottom: 60px;
+        }
+
+        .qr-label {
+            font-size: 11px;
+
+            font-weight: bold;
+
+            letter-spacing: 3px;
+
+            color: var(--burgundy);
+        }
+
+        .qr-heading h2 {
+            font-family: Georgia, "Times New Roman", serif;
+
+            font-size: clamp(45px, 6vw, 80px);
+
+            line-height: 0.9;
+
+            font-weight: normal;
+        }
+
+        .qr-heading h2 span {
+            color: var(--burgundy);
+        }
+
+        .qr-grid {
+            display: grid;
+
+            grid-template-columns:
+                repeat(5, 1fr);
+
+            gap: 20px;
+        }
+
+        .qr-card {
+            background: var(--cream);
+
+            padding: 25px;
+
+            text-align: center;
+
+            border: 1px solid var(--line);
+
+            transition:
+                transform 0.3s ease,
+                background 0.3s ease;
+        }
+
+        .qr-card:hover {
+            transform: translateY(-8px);
+
+            background: var(--white);
+        }
+
+        .qr-card img {
+            width: 150px;
+
+            height: 150px;
+
+            object-fit: contain;
+
+            margin: 0 auto 20px;
+        }
+
+        .qr-card h3 {
+            font-family: Georgia, "Times New Roman", serif;
+
+            font-size: 22px;
+
+            font-weight: normal;
+
+            color: var(--burgundy);
+        }
+
+        .qr-card p {
+            margin-top: 7px;
+
+            font-size: 10px;
+
+            letter-spacing: 1px;
+
+            text-transform: uppercase;
+
+            color: var(--brown-light);
+        }
+
+
+        /* =========================
+           FINAL CTA
+        ========================== */
+
+        .closing {
+            padding: 120px 5vw;
+
+            background: var(--burgundy);
+
+            color: var(--white);
+
+            text-align: center;
+
+            position: relative;
+
+            overflow: hidden;
+        }
+
+        .closing::before {
+            content: "HELLO";
+
+            position: absolute;
+
+            left: -20px;
+
+            bottom: -75px;
+
+            font-family: Georgia, "Times New Roman", serif;
+
+            font-size: 230px;
+
+            opacity: 0.06;
+
+            white-space: nowrap;
+        }
+
+        .closing p {
+            font-size: 11px;
+
+            letter-spacing: 4px;
+
+            font-weight: bold;
+
+            margin-bottom: 30px;
+
+            position: relative;
+        }
+
+        .closing h2 {
+            font-family: Georgia, "Times New Roman", serif;
+
+            font-size: clamp(55px, 8vw, 120px);
+
+            line-height: 0.88;
+
+            font-weight: normal;
+
+            position: relative;
+        }
+
+        .closing h2 span {
+            display: block;
+
+            margin-left: 15%;
+        }
+
+
+        /* =========================
+           FOOTER
+        ========================== */
+
+        footer {
+            padding: 28px 5vw;
+
+            display: flex;
+
+            justify-content: space-between;
+
+            align-items: center;
+
+            border-top: 1px solid var(--line);
+
+            font-size: 11px;
+
+            letter-spacing: 1px;
+        }
+
+        footer span {
+            color: var(--brown-light);
+        }
+
+
+        /* =========================
+           TABLET
+        ========================== */
+
+        @media (max-width: 1050px) {
+
+            .qr-grid {
+                grid-template-columns:
+                    repeat(3, 1fr);
+            }
+
+        }
+
+
+        @media (max-width: 950px) {
+
+            nav {
+                gap: 15px;
+            }
+
+            nav a {
+                font-size: 10px;
+            }
+
+            .hero {
+                grid-template-columns: 1fr;
+
+                min-height: auto;
+
+                padding-top: 70px;
+            }
+
+            .hero-side {
+                min-height: 340px;
+            }
+
+            .contact-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+
+            .qr-heading {
+                grid-template-columns: 1fr;
+
+                gap: 25px;
+            }
+
+            .qr-grid {
+                grid-template-columns:
+                    repeat(2, 1fr);
+            }
+
+        }
+
+
+        /* =========================
+           MOBILE
+        ========================== */
+
+        @media (max-width: 700px) {
+
+            header {
+                padding: 20px 6vw;
+
+                flex-direction: column;
+
+                gap: 20px;
+            }
+
+            .logo {
+                font-size: 24px;
+            }
+
+            nav {
+                width: 100%;
+
+                justify-content: center;
+
+                flex-wrap: wrap;
+
+                gap: 12px 18px;
+            }
+
+            nav a {
+                font-size: 9px;
+
+                letter-spacing: 1px;
+            }
+
+
+            .hero {
+                padding: 55px 6vw 50px;
+
+                gap: 45px;
+            }
+
+            .hero h1 {
+                font-size: clamp(55px, 17vw, 95px);
+
+                letter-spacing: -4px;
+            }
+
+            .hero h1 span {
+                margin-left: 7%;
+            }
+
+            .hero-description {
+                margin-left: 7%;
+
+                margin-top: 35px;
+
+                font-size: 14px;
+            }
+
+            .hero-side {
+                min-height: 320px;
+
+                padding: 30px;
+            }
+
+            .hero-side h2 {
+                font-size: 45px;
+            }
+
+
+            .contact-section {
+                padding: 60px 6vw;
+            }
+
+            .contact-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .contact-item {
+                min-height: 160px;
+            }
+
+            .contact-value {
+                font-size: 28px;
+            }
+
+
+            .social-section {
+                padding: 20px 6vw 70px;
+            }
+
+            .social-title {
+                font-size: 52px;
+
+                margin-bottom: 35px;
+            }
+
+            .social-link {
+                padding: 20px 5px;
+            }
+
+            .social-name strong {
+                font-size: 27px;
+            }
+
+            .social-arrow {
+                font-size: 18px;
+            }
+
+
+            .qr-section {
+                padding: 70px 6vw;
+            }
+
+            .qr-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .qr-card {
+                padding: 30px;
+            }
+
+            .qr-card img {
+                width: 180px;
+
+                height: 180px;
+            }
+
+
+            .closing {
+                padding: 80px 6vw;
+            }
+
+            .closing h2 {
+                font-size: 58px;
+            }
+
+
+            footer {
+                padding: 22px 6vw;
+
+                flex-direction: column;
+
+                gap: 10px;
+
+                text-align: center;
+            }
+
+        }
+
+    </style>
+</head>
+
+
+<body>
+
+
+    <!-- =========================
+         HEADER
+    ========================== -->
+
+    <header>
+
+        <a href="index.html" class="logo">
+            JAYANTI.
+        </a>
+
+        <nav>
+
+            <a href="index.html">Home</a>
+
+            <a href="about.html">About</a>
+
+            <a href="skills.html">Skills</a>
+
+            <a href="certifications.html">Certifications</a>
+
+            <a href="hackathons.html">Hackathons</a>
+
+            <a href="hobbies.html">Hobbies</a>
+
+            <a href="contact.html">Contact</a>
+
+        </nav>
+
+    </header>
+
+
+
+    <!-- =========================
+         HERO
+    ========================== -->
+
+    <section class="hero">
+
+        <div class="hero-left">
+
+            <div class="hero-number">
+                07 / CONNECT
+            </div>
+
+            <h1>
+                CONTACT<span>ME.</span>
+            </h1>
+
+            <p class="hero-description">
+                Whether it's an opportunity, collaboration, conversation
+                or simply a chance to connect, feel free to reach out.
+            </p>
+
+        </div>
+
+
+        <div class="hero-side">
+
+            <div class="hero-side-label">
+                LET'S CONNECT
+            </div>
+
+            <h2>
+                SAY<br>
+                HELLO.<br>
+                LET'S TALK.
+            </h2>
+
+            <p>
+                I'm always open to connecting with people, discovering
+                new opportunities and learning from different experiences.
+            </p>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =========================
+         DIRECT CONTACT
+    ========================== -->
+
+    <section class="contact-section">
+
+        <div class="section-label">
+            DIRECT CONTACT
+        </div>
+
+
+        <div class="contact-grid">
+
+
+            <!-- EMAIL -->
+
+            <a
+                href="mailto:singhjayanti665@gmail.com"
+                class="contact-item"
+            >
+
+                <div class="contact-number">
+                    01
+                </div>
+
+                <div class="contact-type">
+                    Email
+                </div>
+
+                <div class="contact-value">
+                    singhjayanti665@gmail.com
+                </div>
+
+            </a>
+
+
+            <!-- WHATSAPP -->
+
+            <a
+                href="https://wa.me/918791486133"
+                target="_blank"
+                rel="noopener"
+                class="contact-item"
+            >
+
+                <div class="contact-number">
+                    02
+                </div>
+
+                <div class="contact-type">
+                    WhatsApp
+                </div>
+
+                <div class="contact-value">
+                    +91 87914 86133
+                </div>
+
+            </a>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =========================
+         SOCIAL PROFILES
+    ========================== -->
+
+    <section class="social-section">
+
+        <h2 class="social-title">
+            FIND ME <span>ONLINE.</span>
+        </h2>
+
+
+        <div class="social-list">
+
+
+            <!-- LINKEDIN -->
+
+            <a
+                href="https://www.linkedin.com/in/jayantisingh/"
+                target="_blank"
+                rel="noopener"
+                class="social-link"
+            >
+
+                <div class="social-name">
+
+                    <span class="social-number">
+                        01
+                    </span>
+
+                    <strong>
+                        LinkedIn
+                    </strong>
+
+                </div>
+
+                <span class="social-arrow">
+                    →
+                </span>
+
+            </a>
+
+
+
+            <!-- GITHUB -->
+
+            <a
+                href="https://github.com/jayanti1008"
+                target="_blank"
+                rel="noopener"
+                class="social-link"
+            >
+
+                <div class="social-name">
+
+                    <span class="social-number">
+                        02
+                    </span>
+
+                    <strong>
+                        GitHub
+                    </strong>
+
+                </div>
+
+                <span class="social-arrow">
+                    →
+                </span>
+
+            </a>
+
+
+
+            <!-- LEETCODE -->
+
+            <a
+                href="https://leetcode.com/u/9GIBnSpsWx/"
+                target="_blank"
+                rel="noopener"
+                class="social-link"
+            >
+
+                <div class="social-name">
+
+                    <span class="social-number">
+                        03
+                    </span>
+
+                    <strong>
+                        LeetCode
+                    </strong>
+
+                </div>
+
+                <span class="social-arrow">
+                    →
+                </span>
+
+            </a>
+
+
+
+            <!-- INSTAGRAM -->
+
+            <a
+                href="https://www.instagram.com/jayanti.s_01/"
+                target="_blank"
+                rel="noopener"
+                class="social-link"
+            >
+
+                <div class="social-name">
+
+                    <span class="social-number">
+                        04
+                    </span>
+
+                    <strong>
+                        Instagram
+                    </strong>
+
+                </div>
+
+                <span class="social-arrow">
+                    →
+                </span>
+
+            </a>
+
+
+
+            <!-- X -->
+
+            <a
+                href="https://x.com/JayantiSingh01"
+                target="_blank"
+                rel="noopener"
+                class="social-link"
+            >
+
+                <div class="social-name">
+
+                    <span class="social-number">
+                        05
+                    </span>
+
+                    <strong>
+                        X / Twitter
+                    </strong>
+
+                </div>
+
+                <span class="social-arrow">
+                    →
+                </span>
+
+            </a>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =========================
+         QR CODES
+    ========================== -->
+
+    <section class="qr-section">
+
+
+        <div class="qr-heading">
+
+            <div class="qr-label">
+                SCAN & CONNECT
+            </div>
+
+            <h2>
+                KEEP IN <span>TOUCH.</span>
+            </h2>
+
+        </div>
+
+
+        <div class="qr-grid">
+
+
+            <!-- EMAIL QR -->
+
+            <div class="qr-card">
+
+                <img
+                    src="images/qr/email.jpg"
+                    alt="Email QR Code"
+                >
+
+                <h3>
+                    Email
+                </h3>
+
+                <p>
+                    Send Me a Message
+                </p>
+
+            </div>
+
+
+
+            <!-- WHATSAPP QR -->
+
+            <div class="qr-card">
+
+                <img
+                    src="images/qr/whatsapp.jpg"
+                    alt="WhatsApp QR Code"
+                >
+
+                <h3>
+                    WhatsApp
+                </h3>
+
+                <p>
+                    Chat With Me
+                </p>
+
+            </div>
+
+
+
+            <!-- LINKEDIN QR -->
+
+            <div class="qr-card">
+
+                <img
+                    src="images/qr/linkedin.jpg"
+                    alt="LinkedIn QR Code"
+                >
+
+                <h3>
+                    LinkedIn
+                </h3>
+
+                <p>
+                    Professional Profile
+                </p>
+
+            </div>
+
+
+
+            <!-- GITHUB QR -->
+
+            <div class="qr-card">
+
+                <img
+                    src="images/qr/github.jpg"
+                    alt="GitHub QR Code"
+                >
+
+                <h3>
+                    GitHub
+                </h3>
+
+                <p>
+                    Code & Projects
+                </p>
+
+            </div>
+
+
+
+            <!-- INSTAGRAM QR -->
+
+            <div class="qr-card">
+
+                <img
+                    src="images/qr/instagram.jpg"
+                    alt="Instagram QR Code"
+                >
+
+                <h3>
+                    Instagram
+                </h3>
+
+                <p>
+                    Follow Me
+                </p>
+
+            </div>
+
+
+            <!-- LEETCODE QR -->
+
+            <div class="qr-card">
+
+                <img
+                    src="images/qr/leetcode.jpg"
+                    alt="LeetCode QR Code"
+                >
+
+                <h3>
+                    LeetCode
+                </h3>
+
+                <p>
+                    Coding Profile
+                </p>
+
+            </div>
+
+
+            <!-- X QR -->
+
+            <div class="qr-card">
+
+                <img
+                    src="images/qr/x.jpg"
+                    alt="X QR Code"
+                >
+
+                <h3>
+                    X / Twitter
+                </h3>
+
+                <p>
+                    Follow Me
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =========================
+         CLOSING
+    ========================== -->
+
+    <section class="closing">
+
+        <p>
+            HAVE AN IDEA OR OPPORTUNITY?
+        </p>
+
+        <h2>
+            LET'S<br>
+            <span>CONNECT.</span>
+        </h2>
+
+    </section>
+
+
+
+    <!-- =========================
+         FOOTER
+    ========================== -->
+
+    <footer>
+
+        <span>
+            © 2026 Jayanti
+        </span>
+
+        <span>
+            B.Tech · Information Science & Engineering
+        </span>
+
+    </footer>
+
+
+</body>
+
+</html>

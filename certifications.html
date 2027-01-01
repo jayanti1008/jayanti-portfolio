@@ -1,0 +1,3326 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Certifications | Jayanti</title>
+
+
+    <style>
+
+        /* =========================================================
+           VARIABLES
+        ========================================================= */
+
+        :root {
+
+            --cream: #f4ecdf;
+            --cream-dark: #e9dccb;
+
+            --burgundy: #641d2d;
+            --burgundy-dark: #45121f;
+
+            --brown: #241c19;
+            --brown-light: #665850;
+
+            --line: #b9a99a;
+
+            --white: #fffaf3;
+
+        }
+
+
+        /* =========================================================
+           RESET
+        ========================================================= */
+
+        * {
+
+            margin: 0;
+            padding: 0;
+
+            box-sizing: border-box;
+
+        }
+
+
+        html {
+
+            scroll-behavior: smooth;
+
+        }
+
+
+        body {
+
+            background: var(--cream);
+
+            color: var(--brown);
+
+            font-family: Arial, Helvetica, sans-serif;
+
+            overflow-x: hidden;
+
+        }
+
+
+        a {
+
+            color: inherit;
+
+            text-decoration: none;
+
+        }
+
+
+
+        /* =========================================================
+           HEADER
+        ========================================================= */
+
+        header {
+
+            width: 100%;
+
+            padding: 28px 6%;
+
+            display: flex;
+
+            justify-content: space-between;
+
+            align-items: center;
+
+            border-bottom: 1px solid var(--line);
+
+        }
+
+
+        .logo {
+
+            font-family: Georgia, "Times New Roman", serif;
+
+            font-size: 28px;
+
+            font-weight: bold;
+
+            color: var(--burgundy);
+
+        }
+
+
+        nav {
+
+            display: flex;
+
+            gap: 28px;
+
+            align-items: center;
+
+        }
+
+
+        nav a {
+
+            font-size: 10px;
+
+            font-weight: bold;
+
+            letter-spacing: 1.5px;
+
+            text-transform: uppercase;
+
+            position: relative;
+
+            padding-bottom: 5px;
+
+        }
+
+
+        nav a::after {
+
+            content: "";
+
+            position: absolute;
+
+            left: 0;
+
+            bottom: 0;
+
+            width: 0;
+
+            height: 1px;
+
+            background: var(--burgundy);
+
+            transition: width 0.3s ease;
+
+        }
+
+
+        nav a:hover::after {
+
+            width: 100%;
+
+        }
+
+
+        nav a:hover {
+
+            color: var(--burgundy);
+
+        }
+
+
+
+        /* =========================================================
+           HERO
+        ========================================================= */
+
+        .cert-hero {
+
+            min-height: 72vh;
+
+            padding: 8% 6% 7%;
+
+            display: grid;
+
+            grid-template-columns: 1.5fr 0.7fr;
+
+            gap: 50px;
+
+            align-items: end;
+
+            border-bottom: 1px solid var(--line);
+
+        }
+
+
+        .hero-number {
+
+            font-size: 11px;
+
+            letter-spacing: 3px;
+
+            font-weight: bold;
+
+            color: var(--burgundy);
+
+            margin-bottom: 35px;
+
+        }
+
+
+        .cert-hero h1 {
+
+            font-family: Georgia, "Times New Roman", serif;
+
+            font-size: clamp(65px, 12vw, 175px);
+
+            line-height: 0.72;
+
+            letter-spacing: -8px;
+
+            text-transform: uppercase;
+
+        }
+
+
+        .hero-dark {
+
+            display: block;
+
+            color: var(--brown);
+
+            font-style: normal;
+
+        }
+
+
+        .hero-burgundy {
+
+            display: block;
+
+            color: var(--burgundy);
+
+            font-style: italic;
+
+            font-weight: normal;
+
+            margin-left: 5%;
+
+        }
+
+
+        .hero-side {
+
+            padding-bottom: 10px;
+
+        }
+
+
+        .hero-side-label {
+
+            font-size: 10px;
+
+            letter-spacing: 2px;
+
+            font-weight: bold;
+
+            color: var(--burgundy);
+
+            margin-bottom: 18px;
+
+        }
+
+
+        .hero-side p {
+
+            font-family: Georgia, "Times New Roman", serif;
+
+            font-size: 24px;
+
+            line-height: 1.35;
+
+            max-width: 380px;
+
+        }
+
+
+
+        /* =========================================================
+           INTRO
+        ========================================================= */
+
+        .cert-intro {
+
+            padding: 100px 10%;
+
+            display: grid;
+
+            grid-template-columns: 0.7fr 1.3fr;
+
+            gap: 80px;
+
+            border-bottom: 1px solid var(--line);
+
+        }
+
+
+        .intro-label {
+
+            font-size: 10px;
+
+            letter-spacing: 2px;
+
+            font-weight: bold;
+
+            color: var(--burgundy);
+
+        }
+
+
+        .cert-intro h2 {
+
+            font-family: Georgia, "Times New Roman", serif;
+
+            font-size: clamp(45px, 6vw, 80px);
+
+            line-height: 0.78;
+
+            letter-spacing: -4px;
+
+            text-transform: uppercase;
+
+            margin-bottom: 35px;
+
+        }
+
+
+        .cert-intro h2 span {
+
+            display: block;
+
+        }
+
+
+        .cert-intro h2 .dark {
+
+            color: var(--brown);
+
+            font-style: normal;
+
+        }
+
+
+        .cert-intro h2 .burgundy {
+
+            color: var(--burgundy);
+
+            font-style: italic;
+
+            font-weight: normal;
+
+        }
+
+
+        .cert-intro p {
+
+            max-width: 720px;
+
+            font-size: 17px;
+
+            line-height: 1.8;
+
+            color: var(--brown-light);
+
+        }
+
+
+
+        /* =========================================================
+           CERTIFICATION SECTION
+        ========================================================= */
+
+        .certifications-section {
+
+            padding: 110px 6%;
+
+        }
+
+
+        .section-top {
+
+            display: flex;
+
+            justify-content: space-between;
+
+            align-items: flex-end;
+
+            border-bottom: 1px solid var(--line);
+
+            padding-bottom: 30px;
+
+            margin-bottom: 50px;
+
+        }
+
+
+        .section-top h2 {
+
+            font-family: Georgia, "Times New Roman", serif;
+
+            font-size: clamp(55px, 7vw, 100px);
+
+            line-height: 0.75;
+
+            letter-spacing: -5px;
+
+            text-transform: uppercase;
+
+        }
+
+
+        .section-top h2 .dark {
+
+            color: var(--brown);
+
+            font-style: normal;
+
+        }
+
+
+        .section-top h2 .burgundy {
+
+            color: var(--burgundy);
+
+            font-style: italic;
+
+            font-weight: normal;
+
+        }
+
+
+        .section-count {
+
+            font-size: 11px;
+
+            letter-spacing: 2px;
+
+            font-weight: bold;
+
+            color: var(--brown-light);
+
+        }
+
+
+
+        /* =========================================================
+           CERTIFICATE LIST
+        ========================================================= */
+
+        .certificate-list {
+
+            border-top: 1px solid var(--line);
+
+        }
+
+
+        .certificate-item {
+
+            border-bottom: 1px solid var(--line);
+
+            transition:
+
+                background 0.35s ease,
+
+                padding 0.35s ease;
+
+        }
+
+
+        .certificate-item:hover {
+
+            background: var(--cream-dark);
+
+        }
+
+
+        /* =========================================================
+           SUMMARY
+        ========================================================= */
+
+        .certificate-item summary {
+
+            list-style: none;
+
+            cursor: pointer;
+
+            display: grid;
+
+            grid-template-columns: 80px 1fr 190px 120px;
+
+            gap: 25px;
+
+            align-items: center;
+
+            min-height: 150px;
+
+            padding: 25px 15px;
+
+        }
+
+
+        .certificate-item summary::-webkit-details-marker {
+
+            display: none;
+
+        }
+
+
+        .cert-number {
+
+            font-size: 11px;
+
+            letter-spacing: 2px;
+
+            font-weight: bold;
+
+            color: var(--burgundy);
+
+        }
+
+
+        .cert-name {
+
+            font-family: Georgia, "Times New Roman", serif;
+
+            font-size: clamp(22px, 3vw, 38px);
+
+            line-height: 1;
+
+            text-transform: uppercase;
+
+            transition: color 0.3s ease;
+
+        }
+
+
+        .certificate-item:hover .cert-name {
+
+            color: var(--burgundy);
+
+        }
+
+
+        .cert-provider {
+
+            font-size: 10px;
+
+            line-height: 1.5;
+
+            letter-spacing: 1.5px;
+
+            text-transform: uppercase;
+
+            font-weight: bold;
+
+            color: var(--brown-light);
+
+        }
+
+
+        .cert-date {
+
+            font-size: 10px;
+
+            line-height: 1.5;
+
+            letter-spacing: 1px;
+
+            text-transform: uppercase;
+
+            color: var(--brown-light);
+
+        }
+
+
+        .view-cert {
+
+            text-align: right;
+
+            font-size: 10px;
+
+            font-weight: bold;
+
+            letter-spacing: 1.5px;
+
+            color: var(--burgundy);
+
+        }
+
+
+
+        /* =========================================================
+           CERTIFICATE DETAILS
+        ========================================================= */
+
+        .certificate-details {
+
+            padding: 0 15px 45px 120px;
+
+            display: grid;
+
+            grid-template-columns: 1fr 1fr;
+
+            gap: 50px;
+
+        }
+
+
+        .certificate-preview {
+
+            background: var(--white);
+
+            border: 1px solid var(--line);
+
+            padding: 20px;
+
+        }
+
+
+        .certificate-preview img {
+
+            display: block;
+
+            width: 100%;
+
+            max-height: 560px;
+
+            object-fit: contain;
+
+            background: var(--cream);
+
+        }
+
+
+        .certificate-info {
+
+            padding: 15px 0;
+
+        }
+
+
+        .certificate-info-label {
+
+            font-size: 10px;
+
+            font-weight: bold;
+
+            letter-spacing: 2px;
+
+            color: var(--burgundy);
+
+            margin-bottom: 15px;
+
+        }
+
+
+        .certificate-info h3 {
+
+            font-family: Georgia, "Times New Roman", serif;
+
+            font-size: clamp(30px, 4vw, 55px);
+
+            line-height: 0.9;
+
+            font-weight: normal;
+
+            margin-bottom: 30px;
+
+        }
+
+
+        .certificate-info p {
+
+            font-size: 14px;
+
+            line-height: 1.7;
+
+            color: var(--brown-light);
+
+            margin-bottom: 25px;
+
+        }
+
+
+        .credential-id {
+
+            padding: 18px 0;
+
+            border-top: 1px solid var(--line);
+
+            border-bottom: 1px solid var(--line);
+
+            margin-bottom: 25px;
+
+        }
+
+
+        .credential-id span {
+
+            display: block;
+
+            font-size: 9px;
+
+            letter-spacing: 2px;
+
+            text-transform: uppercase;
+
+            color: var(--burgundy);
+
+            margin-bottom: 8px;
+
+        }
+
+
+        .credential-id strong {
+
+            font-size: 12px;
+
+            word-break: break-all;
+
+        }
+
+
+        .credential-link {
+
+            display: inline-block;
+
+            padding: 14px 20px;
+
+            background: var(--burgundy);
+
+            color: var(--cream);
+
+            font-size: 10px;
+
+            font-weight: bold;
+
+            letter-spacing: 1.5px;
+
+            text-transform: uppercase;
+
+            transition:
+
+                background 0.3s ease,
+
+                transform 0.3s ease;
+
+        }
+
+
+        .credential-link:hover {
+
+            background: var(--burgundy-dark);
+
+            transform: translateY(-3px);
+
+        }
+
+
+
+        /* =========================================================
+           CLOSING
+        ========================================================= */
+
+        .cert-closing {
+
+            padding: 130px 7%;
+
+            background: var(--burgundy);
+
+            color: var(--cream);
+
+            overflow: hidden;
+
+        }
+
+
+        .closing-label {
+
+            font-size: 10px;
+
+            letter-spacing: 3px;
+
+            margin-bottom: 35px;
+
+            opacity: 0.8;
+
+        }
+
+
+        .cert-closing h2 {
+
+            font-family: Georgia, "Times New Roman", serif;
+
+            font-size: clamp(55px, 10vw, 145px);
+
+            line-height: 0.73;
+
+            letter-spacing: -6px;
+
+            text-transform: uppercase;
+
+        }
+
+
+        .cert-closing h2 span {
+
+            display: block;
+
+        }
+
+
+        .cert-closing h2 .normal {
+
+            font-style: normal;
+
+        }
+
+
+        .cert-closing h2 .italic {
+
+            font-style: italic;
+
+            font-weight: normal;
+
+        }
+
+
+        .closing-text {
+
+            margin-top: 60px;
+
+            max-width: 650px;
+
+            font-size: 16px;
+
+            line-height: 1.8;
+
+            opacity: 0.8;
+
+        }
+
+
+
+        /* =========================================================
+           FOOTER
+        ========================================================= */
+
+        footer {
+
+            padding: 30px 6%;
+
+            background: var(--burgundy-dark);
+
+            color: var(--cream);
+
+            display: flex;
+
+            justify-content: space-between;
+
+            align-items: center;
+
+            font-size: 10px;
+
+            letter-spacing: 1.5px;
+
+            text-transform: uppercase;
+
+        }
+
+
+        footer a:hover {
+
+            opacity: 0.6;
+
+        }
+
+
+
+        /* =========================================================
+           TABLET
+        ========================================================= */
+
+        @media (max-width: 1000px) {
+
+
+            .cert-hero {
+
+                grid-template-columns: 1fr;
+
+                min-height: auto;
+
+                gap: 60px;
+
+            }
+
+
+            .cert-intro {
+
+                grid-template-columns: 1fr;
+
+                gap: 45px;
+
+            }
+
+
+            .certificate-item summary {
+
+                grid-template-columns: 60px 1fr 130px;
+
+            }
+
+
+            .cert-date {
+
+                display: none;
+
+            }
+
+
+            .certificate-details {
+
+                padding-left: 60px;
+
+            }
+
+        }
+
+
+
+        /* =========================================================
+           MOBILE
+        ========================================================= */
+
+        @media (max-width: 700px) {
+
+
+            header {
+
+                padding: 22px 5%;
+
+            }
+
+
+            nav {
+
+                gap: 11px;
+
+            }
+
+
+            nav a {
+
+                font-size: 7px;
+
+                letter-spacing: 0.8px;
+
+            }
+
+
+            .cert-hero {
+
+                padding: 90px 5% 70px;
+
+            }
+
+
+            .cert-hero h1 {
+
+                font-size: 18vw;
+
+                letter-spacing: -5px;
+
+            }
+
+
+            .cert-intro {
+
+                padding: 75px 7%;
+
+            }
+
+
+            .cert-intro h2 {
+
+                font-size: 13vw;
+
+            }
+
+
+            .certifications-section {
+
+                padding: 75px 5%;
+
+            }
+
+
+            .section-top {
+
+                display: block;
+
+            }
+
+
+            .section-top h2 {
+
+                font-size: 16vw;
+
+            }
+
+
+            .section-count {
+
+                display: block;
+
+                margin-top: 25px;
+
+            }
+
+
+            .certificate-item summary {
+
+                grid-template-columns: 45px 1fr;
+
+                gap: 15px;
+
+                min-height: 125px;
+
+                padding: 22px 5px;
+
+            }
+
+
+            .cert-number {
+
+                align-self: start;
+
+                padding-top: 5px;
+
+            }
+
+
+            .cert-name {
+
+                font-size: 25px;
+
+            }
+
+
+            .cert-provider {
+
+                grid-column: 2;
+
+            }
+
+
+            .view-cert {
+
+                grid-column: 2;
+
+                text-align: left;
+
+                margin-top: 5px;
+
+            }
+
+
+            .certificate-details {
+
+                padding: 0 5px 35px 60px;
+
+                grid-template-columns: 1fr;
+
+                gap: 30px;
+
+            }
+
+
+            .certificate-preview {
+
+                padding: 10px;
+
+            }
+
+
+            .certificate-info h3 {
+
+                font-size: 38px;
+
+            }
+
+
+            .cert-closing {
+
+                padding: 90px 7%;
+
+            }
+
+
+            .cert-closing h2 {
+
+                font-size: 16vw;
+
+                letter-spacing: -3px;
+
+            }
+
+
+            footer {
+
+                padding: 25px 5%;
+
+                flex-direction: column;
+
+                gap: 15px;
+
+                text-align: center;
+
+            }
+
+        }
+
+    </style>
+
+</head>
+
+
+
+<body>
+
+
+    <!-- =====================================================
+         HEADER
+    ====================================================== -->
+
+    <header>
+
+
+        <a href="index.html" class="logo">
+            JAYANTI.
+        </a>
+
+
+        <nav>
+
+            <a href="index.html">
+                Home
+            </a>
+
+            <a href="about.html">
+                About
+            </a>
+
+            <a href="skills.html">
+                Skills
+            </a>
+
+            <a href="certifications.html">
+                Certificates
+            </a>
+
+            <a href="hackathons.html">
+                Hackathons
+            </a>
+
+            <a href="hobbies.html">
+                Hobbies
+            </a>
+
+            <a href="contact.html">
+                Contact
+            </a>
+
+        </nav>
+
+
+    </header>
+
+
+
+    <main>
+
+
+        <!-- =====================================================
+             HERO
+        ====================================================== -->
+
+        <section class="cert-hero">
+
+
+            <div>
+
+
+                <div class="hero-number">
+                    04 / CERTIFICATIONS.
+                </div>
+
+
+                <h1>
+
+                    <span class="hero-dark">
+                        MY
+                    </span>
+
+                    <span class="hero-burgundy">
+                        CERTIFICATIONS
+                    </span>
+
+                </h1>
+
+
+            </div>
+
+
+
+            <div class="hero-side">
+
+
+                <div class="hero-side-label">
+                    CONTINUOUS LEARNING
+                </div>
+
+
+                <p>
+
+                    22 credentials collected through
+                    courses, certifications and
+                    hands-on learning.
+
+                </p>
+
+
+            </div>
+
+
+        </section>
+
+
+
+        <!-- =====================================================
+             INTRO
+        ====================================================== -->
+
+        <section class="cert-intro">
+
+
+            <div>
+
+                <div class="intro-label">
+                    LEARNING ARCHIVE.
+                </div>
+
+            </div>
+
+
+
+            <div>
+
+
+                <h2>
+
+                    <span class="dark">
+                        LEARN.
+                    </span>
+
+                    <span class="burgundy">
+                        BUILD.
+                    </span>
+
+                    <span class="dark">
+                        KEEP
+                    </span>
+
+                    <span class="burgundy">
+                        GROWING.
+                    </span>
+
+                </h2>
+
+
+                <p>
+
+                    Each certification represents a different
+                    area of exploration — from programming and
+                    data science to artificial intelligence,
+                    cloud, cybersecurity, analytics and
+                    design thinking.
+
+                </p>
+
+
+            </div>
+
+
+        </section>
+
+
+
+        <!-- =====================================================
+             CERTIFICATIONS
+        ====================================================== -->
+
+        <section class="certifications-section">
+
+
+            <div class="section-top">
+
+
+                <h2>
+
+                    <span class="dark">
+                        THE
+                    </span>
+
+                    <span class="burgundy">
+                        ARCHIVE.
+                    </span>
+
+                </h2>
+
+
+                <div class="section-count">
+                    22 CERTIFICATIONS
+                </div>
+
+
+            </div>
+
+
+
+            <div class="certificate-list">
+
+
+
+                <!-- =================================================
+                     01
+                ================================================== -->
+
+                <details class="certificate-item">
+
+
+                    <summary>
+
+
+                        <span class="cert-number">
+                            01
+                        </span>
+
+
+                        <span class="cert-name">
+                            AI Python for Beginners:
+                            Extending Python with Packages and APIs
+                        </span>
+
+
+                        <span class="cert-provider">
+                            DeepLearning.AI
+                        </span>
+
+
+                        <span class="view-cert">
+                            VIEW CERTIFICATE +
+                        </span>
+
+
+                    </summary>
+
+
+
+                    <div class="certificate-details">
+
+
+                        <div class="certificate-preview">
+
+                            <img
+                                src="images/certificates/01-ai-python.jpg"
+                                alt="AI Python for Beginners certificate"
+                            >
+
+                        </div>
+
+
+
+                        <div class="certificate-info">
+
+
+                            <div class="certificate-info-label">
+                                01 / CREDENTIAL
+                            </div>
+
+
+                            <h3>
+                                AI Python for Beginners
+                            </h3>
+
+
+                            <p>
+
+                                AI Python for Beginners:
+                                Extending Python with Packages
+                                and APIs.
+
+                            </p>
+
+
+                            <p>
+
+                                Issued by DeepLearning.AI
+                                in February 2025.
+
+                            </p>
+
+
+                            <a
+                                class="credential-link"
+                                href="https://learn.deeplearning.ai/accomplishments/7fe338bd-2c37-49bd-b8c1-3d64b8aac856"
+                                target="_blank"
+                                rel="noopener"
+                            >
+                                VERIFY CREDENTIAL →
+                            </a>
+
+
+                        </div>
+
+
+                    </div>
+
+
+                </details>
+
+
+
+                <!-- =================================================
+                     02
+                ================================================== -->
+
+                <details class="certificate-item">
+
+
+                    <summary>
+
+                        <span class="cert-number">
+                            02
+                        </span>
+
+
+                        <span class="cert-name">
+                            Python Course for Beginners
+                        </span>
+
+
+                        <span class="cert-provider">
+                            Scaler
+                        </span>
+
+
+                        <span class="view-cert">
+                            VIEW CERTIFICATE +
+                        </span>
+
+                    </summary>
+
+
+
+                    <div class="certificate-details">
+
+
+                        <div class="certificate-preview">
+
+                            <img
+                                src="images/certificates/02-python-scaler.jpg"
+                                alt="Python Course for Beginners certificate"
+                            >
+
+                        </div>
+
+
+                        <div class="certificate-info">
+
+
+                            <div class="certificate-info-label">
+                                02 / CREDENTIAL
+                            </div>
+
+
+                            <h3>
+                                Python Course for Beginners
+                            </h3>
+
+
+                            <p>
+
+                                Certificate of Excellence awarded
+                                by Scaler.
+
+                            </p>
+
+
+                            <p>
+
+                                Issued in November 2025.
+
+                            </p>
+
+
+                        </div>
+
+
+                    </div>
+
+
+                </details>
+
+
+
+                <!-- =================================================
+                     03
+                ================================================== -->
+
+                <details class="certificate-item">
+
+
+                    <summary>
+
+                        <span class="cert-number">
+                            03
+                        </span>
+
+
+                        <span class="cert-name">
+                            Generative AI:
+                            Introduction and Applications
+                        </span>
+
+
+                        <span class="cert-provider">
+                            IBM
+                        </span>
+
+
+                        <span class="view-cert">
+                            VIEW CERTIFICATE +
+                        </span>
+
+                    </summary>
+
+
+
+                    <div class="certificate-details">
+
+
+                        <div class="certificate-preview">
+
+                            <img
+                                src="images/certificates/03-generative-ai-ibm.jpg"
+                                alt="Generative AI certificate"
+                            >
+
+                        </div>
+
+
+                        <div class="certificate-info">
+
+
+                            <div class="certificate-info-label">
+                                03 / CREDENTIAL
+                            </div>
+
+
+                            <h3>
+                                Generative AI
+                            </h3>
+
+
+                            <p>
+
+                                Generative AI:
+                                Introduction and Applications.
+
+                            </p>
+
+
+                            <p>
+                                IBM · February 2025
+                            </p>
+
+
+                            <div class="credential-id">
+
+                                <span>
+                                    Credential ID
+                                </span>
+
+                                <strong>
+                                    SAGA7SN6Q5J6
+                                </strong>
+
+                            </div>
+
+
+                            <a
+                                class="credential-link"
+                                href="https://coursera.org/verify/SAGA7SN6Q5J6"
+                                target="_blank"
+                                rel="noopener"
+                            >
+                                VERIFY CREDENTIAL →
+                            </a>
+
+
+                        </div>
+
+
+                    </div>
+
+
+                </details>
+
+
+
+                <!-- =================================================
+                     04
+                ================================================== -->
+
+                <details class="certificate-item">
+
+
+                    <summary>
+
+                        <span class="cert-number">
+                            04
+                        </span>
+
+
+                        <span class="cert-name">
+                            Data Science for Engineers
+                        </span>
+
+
+                        <span class="cert-provider">
+                            NPTEL
+                        </span>
+
+
+                        <span class="view-cert">
+                            VIEW CERTIFICATE +
+                        </span>
+
+                    </summary>
+
+
+
+                    <div class="certificate-details">
+
+
+                        <div class="certificate-preview">
+
+                            <img
+                                src="images/certificates/04-data-science-engineers.jpg"
+                                alt="Data Science for Engineers certificate"
+                            >
+
+                        </div>
+
+
+                        <div class="certificate-info">
+
+
+                            <div class="certificate-info-label">
+                                04 / CREDENTIAL
+                            </div>
+
+
+                            <h3>
+                                Data Science for Engineers
+                            </h3>
+
+
+                            <p>
+
+                                NPTEL Elite certification for
+                                successfully completing the
+                                8-week Data Science for Engineers
+                                course offered by IIT Madras.
+
+                            </p>
+
+
+                            <p>
+                                Issued March 2026 · Consolidated score: 68%
+                            </p>
+
+
+                            <div class="credential-id">
+
+                                <span>
+                                    Credential ID
+                                </span>
+
+                                <strong>
+                                    NPTEL26CS65S352207071
+                                </strong>
+
+                            </div>
+
+
+                        </div>
+
+
+                    </div>
+
+
+                </details>
+
+
+
+                <!-- =================================================
+                     05
+                ================================================== -->
+
+                <details class="certificate-item">
+
+
+                    <summary>
+
+                        <span class="cert-number">
+                            05
+                        </span>
+
+
+                        <span class="cert-name">
+                            Your Future in Sustainability
+                        </span>
+
+
+                        <span class="cert-provider">
+                            IBM SkillsBuild
+                        </span>
+
+
+                        <span class="view-cert">
+                            VIEW CERTIFICATE +
+                        </span>
+
+                    </summary>
+
+
+                    <div class="certificate-details">
+
+
+                        <div class="certificate-preview">
+
+                            <img
+                                src="images/certificates/05-sustainability.jpg"
+                                alt="Your Future in Sustainability certificate"
+                            >
+
+                        </div>
+
+
+                        <div class="certificate-info">
+
+                            <div class="certificate-info-label">
+                                05 / CREDENTIAL
+                            </div>
+
+                            <h3>
+                                Your Future in Sustainability
+                            </h3>
+
+                            <p>
+                                Certificate awarded by IBM SkillsBuild.
+                            </p>
+
+                            <p>
+                                Issued March 2026.
+                            </p>
+
+                        </div>
+
+
+                    </div>
+
+                </details>
+
+
+
+                <!-- =================================================
+                     06
+                ================================================== -->
+
+                <details class="certificate-item">
+
+
+                    <summary>
+
+                        <span class="cert-number">
+                            06
+                        </span>
+
+
+                        <span class="cert-name">
+                            CS301: Computer Architecture
+                        </span>
+
+
+                        <span class="cert-provider">
+                            Saylor University
+                        </span>
+
+
+                        <span class="view-cert">
+                            VIEW CERTIFICATE +
+                        </span>
+
+                    </summary>
+
+
+                    <div class="certificate-details">
+
+
+                        <div class="certificate-preview">
+
+                            <img
+                                src="images/certificates/06-computer-architecture.jpg"
+                                alt="Computer Architecture certificate"
+                            >
+
+                        </div>
+
+
+                        <div class="certificate-info">
+
+                            <div class="certificate-info-label">
+                                06 / CREDENTIAL
+                            </div>
+
+                            <h3>
+                                Computer Architecture
+                            </h3>
+
+                            <p>
+                                CS301: Computer Architecture.
+                            </p>
+
+                            <p>
+                                Issued May 2026 · Final grade: 95.83%.
+                            </p>
+
+
+                            <div class="credential-id">
+
+                                <span>
+                                    Credential ID
+                                </span>
+
+                                <strong>
+                                    4701423430JJ
+                                </strong>
+
+                            </div>
+
+
+                            <a
+                                class="credential-link"
+                                href="https://learn.saylor.org/admin/tool/certificate/index.php?code=4701423430JJ"
+                                target="_blank"
+                                rel="noopener"
+                            >
+                                VERIFY CREDENTIAL →
+                            </a>
+
+                        </div>
+
+
+                    </div>
+
+                </details>
+
+
+
+                <!-- =================================================
+                     07
+                ================================================== -->
+
+                <details class="certificate-item">
+
+
+                    <summary>
+
+                        <span class="cert-number">
+                            07
+                        </span>
+
+                        <span class="cert-name">
+                            Enterprise Design Thinking Practitioner
+                        </span>
+
+                        <span class="cert-provider">
+                            IBM
+                        </span>
+
+                        <span class="view-cert">
+                            VIEW CERTIFICATE +
+                        </span>
+
+                    </summary>
+
+
+                    <div class="certificate-details">
+
+
+                        <div class="certificate-preview">
+
+                            <img
+                                src="images/certificates/07-design-thinking.jpg"
+                                alt="Enterprise Design Thinking Practitioner certificate"
+                            >
+
+                        </div>
+
+
+                        <div class="certificate-info">
+
+                            <div class="certificate-info-label">
+                                07 / CREDENTIAL
+                            </div>
+
+                            <h3>
+                                Enterprise Design Thinking
+                            </h3>
+
+                            <p>
+                                Enterprise Design Thinking Practitioner
+                                credential issued by IBM SkillsBuild.
+                            </p>
+
+                            <p>
+                                Issued March 2026.
+                            </p>
+
+
+                            <div class="credential-id">
+
+                                <span>
+                                    Credential ID
+                                </span>
+
+                                <strong>
+                                    26b1b178-ee99-4220-9392-eb1da486cb64
+                                </strong>
+
+                            </div>
+
+
+                            <a
+                                class="credential-link"
+                                href="https://www.credly.com/badges/26b1b178-ee99-4220-9392-eb1da486cb64/public_url"
+                                target="_blank"
+                                rel="noopener"
+                            >
+                                VERIFY CREDENTIAL →
+                            </a>
+
+                        </div>
+
+
+                    </div>
+
+                </details>
+
+
+
+                <!-- =================================================
+                     08
+                ================================================== -->
+
+                <details class="certificate-item">
+
+
+                    <summary>
+
+                        <span class="cert-number">
+                            08
+                        </span>
+
+                        <span class="cert-name">
+                            AI Fundamentals:
+                            Foundations for Understanding AI
+                        </span>
+
+                        <span class="cert-provider">
+                            IBM SkillsBuild
+                        </span>
+
+                        <span class="view-cert">
+                            VIEW CERTIFICATE +
+                        </span>
+
+                    </summary>
+
+
+                    <div class="certificate-details">
+
+
+                        <div class="certificate-preview">
+
+                            <img
+                                src="images/certificates/08-ai-fundamentals.jpg"
+                                alt="AI Fundamentals certificate"
+                            >
+
+                        </div>
+
+
+                        <div class="certificate-info">
+
+                            <div class="certificate-info-label">
+                                08 / CREDENTIAL
+                            </div>
+
+                            <h3>
+                                AI Fundamentals
+                            </h3>
+
+                            <p>
+                                Foundations for Understanding AI.
+                            </p>
+
+                            <p>
+                                IBM SkillsBuild · July 2026
+                            </p>
+
+
+                            <div class="credential-id">
+
+                                <span>
+                                    Credential ID
+                                </span>
+
+                                <strong>
+                                    11737b3a-fe84-4a47-b461-19808af70ed0
+                                </strong>
+
+                            </div>
+
+
+                            <a
+                                class="credential-link"
+                                href="https://www.credly.com/badges/11737b3a-fe84-4a47-b461-19808af70ed0/public_url"
+                                target="_blank"
+                                rel="noopener"
+                            >
+                                VERIFY CREDENTIAL →
+                            </a>
+
+                        </div>
+
+
+                    </div>
+
+                </details>
+
+
+
+                <!-- =================================================
+                     09
+                ================================================== -->
+
+                <details class="certificate-item">
+
+
+                    <summary>
+
+                        <span class="cert-number">
+                            09
+                        </span>
+
+                        <span class="cert-name">
+                            Introduction to Cybersecurity
+                        </span>
+
+                        <span class="cert-provider">
+                            Cisco
+                        </span>
+
+                        <span class="view-cert">
+                            VIEW CERTIFICATE +
+                        </span>
+
+                    </summary>
+
+
+                    <div class="certificate-details">
+
+
+                        <div class="certificate-preview">
+
+                            <img
+                                src="images/certificates/09-cybersecurity.jpg"
+                                alt="Introduction to Cybersecurity certificate"
+                            >
+
+                        </div>
+
+
+                        <div class="certificate-info">
+
+                            <div class="certificate-info-label">
+                                09 / CREDENTIAL
+                            </div>
+
+                            <h3>
+                                Introduction to Cybersecurity
+                            </h3>
+
+                            <p>
+                                Cisco cybersecurity credential.
+                            </p>
+
+                            <p>
+                                Issued July 2026.
+                            </p>
+
+
+                            <div class="credential-id">
+
+                                <span>
+                                    Credential ID
+                                </span>
+
+                                <strong>
+                                    807e62c8-ebdc-4d69-9457-deabe4930a3a
+                                </strong>
+
+                            </div>
+
+
+                            <a
+                                class="credential-link"
+                                href="https://www.credly.com/badges/807e62c8-ebdc-4d69-9457-deabe4930a3a/public_url"
+                                target="_blank"
+                                rel="noopener"
+                            >
+                                VERIFY CREDENTIAL →
+                            </a>
+
+                        </div>
+
+
+                    </div>
+
+                </details>
+
+
+
+                <!-- =================================================
+                     10
+                ================================================== -->
+
+                <details class="certificate-item">
+
+
+                    <summary>
+
+                        <span class="cert-number">
+                            10
+                        </span>
+
+                        <span class="cert-name">
+                            Oracle AI Database Certified
+                            Foundations Associate
+                        </span>
+
+                        <span class="cert-provider">
+                            Oracle
+                        </span>
+
+                        <span class="view-cert">
+                            VIEW CERTIFICATE +
+                        </span>
+
+                    </summary>
+
+
+                    <div class="certificate-details">
+
+
+                        <div class="certificate-preview">
+
+                            <img
+                                src="images/certificates/10-oracle-ai-database.jpg"
+                                alt="Oracle AI Database certification"
+                            >
+
+                        </div>
+
+
+                        <div class="certificate-info">
+
+                            <div class="certificate-info-label">
+                                10 / CREDENTIAL
+                            </div>
+
+                            <h3>
+                                Oracle AI Database
+                            </h3>
+
+                            <p>
+                                Oracle AI Database Certified
+                                Foundations Associate.
+                            </p>
+
+                            <p>
+                                Issued July 2026 · Expires July 2028.
+                            </p>
+
+
+                            <a
+                                class="credential-link"
+                                href="https://catalog-education.oracle.com/pls/certview/sharebadge?id=BABB25CE5A398596AD660C36FCF2C3FE441A9E0A3502FC464828A571F636B2FA"
+                                target="_blank"
+                                rel="noopener"
+                            >
+                                VERIFY CREDENTIAL →
+                            </a>
+
+                        </div>
+
+
+                    </div>
+
+                </details>
+
+
+
+                <!-- =================================================
+                     11
+                ================================================== -->
+
+                <details class="certificate-item">
+
+
+                    <summary>
+
+                        <span class="cert-number">
+                            11
+                        </span>
+
+                        <span class="cert-name">
+                            Oracle Cloud Infrastructure 2026
+                            Certified AI Foundations Associate
+                        </span>
+
+                        <span class="cert-provider">
+                            Oracle
+                        </span>
+
+                        <span class="view-cert">
+                            VIEW CERTIFICATE +
+                        </span>
+
+                    </summary>
+
+
+                    <div class="certificate-details">
+
+
+                        <div class="certificate-preview">
+
+                            <img
+                                src="images/certificates/11-oci-ai-foundations.jpg"
+                                alt="Oracle Cloud Infrastructure AI Foundations certificate"
+                            >
+
+                        </div>
+
+
+                        <div class="certificate-info">
+
+                            <div class="certificate-info-label">
+                                11 / CREDENTIAL
+                            </div>
+
+                            <h3>
+                                OCI AI Foundations
+                            </h3>
+
+                            <p>
+                                Oracle Cloud Infrastructure
+                                Certified AI Foundations Associate.
+                            </p>
+
+                            <p>
+                                Issued July 2026 · Expires July 2028.
+                            </p>
+
+
+                            <a
+                                class="credential-link"
+                                href="https://catalog-education.oracle.com/pls/certview/sharebadge?id=08C241FFC9F67C00E810CEBD840289769C322AD9926C0A2672CD7D439D60780F"
+                                target="_blank"
+                                rel="noopener"
+                            >
+                                VERIFY CREDENTIAL →
+                            </a>
+
+                        </div>
+
+
+                    </div>
+
+                </details>
+
+
+
+                <!-- =================================================
+                     12
+                ================================================== -->
+
+                <details class="certificate-item">
+
+
+                    <summary>
+
+                        <span class="cert-number">
+                            12
+                        </span>
+
+                        <span class="cert-name">
+                            Data Science Essentials with Python
+                        </span>
+
+                        <span class="cert-provider">
+                            Cisco
+                        </span>
+
+                        <span class="view-cert">
+                            VIEW CERTIFICATE +
+                        </span>
+
+                    </summary>
+
+
+                    <div class="certificate-details">
+
+
+                        <div class="certificate-preview">
+
+                            <img
+                                src="images/certificates/12-data-science-python.jpg"
+                                alt="Data Science Essentials with Python certificate"
+                            >
+
+                        </div>
+
+
+                        <div class="certificate-info">
+
+                            <div class="certificate-info-label">
+                                12 / CREDENTIAL
+                            </div>
+
+                            <h3>
+                                Data Science Essentials
+                            </h3>
+
+                            <p>
+                                Data Science Essentials with Python.
+                            </p>
+
+                            <p>
+                                Cisco · July 2026
+                            </p>
+
+
+                            <div class="credential-id">
+
+                                <span>
+                                    Credential ID
+                                </span>
+
+                                <strong>
+                                    65d79da2-15fd-4d6d-a3d3-8ea38bd42cab
+                                </strong>
+
+                            </div>
+
+
+                            <a
+                                class="credential-link"
+                                href="https://www.credly.com/badges/65d79da2-15fd-4d6d-a3d3-8ea38bd42cab/public_url"
+                                target="_blank"
+                                rel="noopener"
+                            >
+                                VERIFY CREDENTIAL →
+                            </a>
+
+                        </div>
+
+
+                    </div>
+
+                </details>
+
+
+
+                <!-- =================================================
+                     13
+                ================================================== -->
+
+                <details class="certificate-item">
+
+
+                    <summary>
+
+                        <span class="cert-number">
+                            13
+                        </span>
+
+                        <span class="cert-name">
+                            Python Essentials 1
+                        </span>
+
+                        <span class="cert-provider">
+                            Cisco
+                        </span>
+
+                        <span class="view-cert">
+                            VIEW CERTIFICATE +
+                        </span>
+
+                    </summary>
+
+
+                    <div class="certificate-details">
+
+
+                        <div class="certificate-preview">
+
+                            <img
+                                src="images/certificates/13-python-essentials.jpg"
+                                alt="Python Essentials 1 certificate"
+                            >
+
+                        </div>
+
+
+                        <div class="certificate-info">
+
+                            <div class="certificate-info-label">
+                                13 / CREDENTIAL
+                            </div>
+
+                            <h3>
+                                Python Essentials 1
+                            </h3>
+
+                            <p>
+                                Cisco Networking Academy /
+                                Python Institute.
+                            </p>
+
+                            <p>
+                                Issued July 2026.
+                            </p>
+
+
+                            <div class="credential-id">
+
+                                <span>
+                                    Credential ID
+                                </span>
+
+                                <strong>
+                                    66ae4bee-7b30-49d5-86a9-c427d06ed50a
+                                </strong>
+
+                            </div>
+
+
+                            <a
+                                class="credential-link"
+                                href="https://www.credly.com/badges/66ae4bee-7b30-49d5-86a9-c427d06ed50a/public_url"
+                                target="_blank"
+                                rel="noopener"
+                            >
+                                VERIFY CREDENTIAL →
+                            </a>
+
+                        </div>
+
+
+                    </div>
+
+                </details>
+
+
+
+                <!-- =================================================
+                     14
+                ================================================== -->
+
+                <details class="certificate-item">
+
+
+                    <summary>
+
+                        <span class="cert-number">
+                            14
+                        </span>
+
+                        <span class="cert-name">
+                            Advanced SQL
+                        </span>
+
+                        <span class="cert-provider">
+                            Kaggle
+                        </span>
+
+                        <span class="view-cert">
+                            VIEW CERTIFICATE +
+                        </span>
+
+                    </summary>
+
+
+                    <div class="certificate-details">
+
+
+                        <div class="certificate-preview">
+
+                            <img
+                                src="images/certificates/14-advanced-sql.jpg"
+                                alt="Advanced SQL certificate"
+                            >
+
+                        </div>
+
+
+                        <div class="certificate-info">
+
+                            <div class="certificate-info-label">
+                                14 / CREDENTIAL
+                            </div>
+
+                            <h3>
+                                Advanced SQL
+                            </h3>
+
+                            <p>
+                                Certificate of completion awarded
+                                by Kaggle.
+                            </p>
+
+                            <p>
+                                Issued July 2026.
+                            </p>
+
+
+                            <a
+                                class="credential-link"
+                                href="https://www.kaggle.com/learn/certification/heywhatsup2005/advanced-sql"
+                                target="_blank"
+                                rel="noopener"
+                            >
+                                VERIFY CREDENTIAL →
+                            </a>
+
+                        </div>
+
+
+                    </div>
+
+                </details>
+
+
+
+                <!-- =================================================
+                     15
+                ================================================== -->
+
+                <details class="certificate-item">
+
+
+                    <summary>
+
+                        <span class="cert-number">
+                            15
+                        </span>
+
+                        <span class="cert-name">
+                            Intro to SQL
+                        </span>
+
+                        <span class="cert-provider">
+                            Kaggle
+                        </span>
+
+                        <span class="view-cert">
+                            VIEW CERTIFICATE +
+                        </span>
+
+                    </summary>
+
+
+                    <div class="certificate-details">
+
+
+                        <div class="certificate-preview">
+
+                            <img
+                                src="images/certificates/15-intro-sql.jpg"
+                                alt="Intro to SQL certificate"
+                            >
+
+                        </div>
+
+
+                        <div class="certificate-info">
+
+                            <div class="certificate-info-label">
+                                15 / CREDENTIAL
+                            </div>
+
+                            <h3>
+                                Intro to SQL
+                            </h3>
+
+                            <p>
+                                Certificate of completion awarded
+                                by Kaggle.
+                            </p>
+
+                            <p>
+                                Issued July 2026.
+                            </p>
+
+
+                            <a
+                                class="credential-link"
+                                href="https://www.kaggle.com/learn/certification/heywhatsup2005/intro-to-sql"
+                                target="_blank"
+                                rel="noopener"
+                            >
+                                VERIFY CREDENTIAL →
+                            </a>
+
+                        </div>
+
+
+                    </div>
+
+                </details>
+
+
+
+                <!-- =================================================
+                     16
+                ================================================== -->
+
+                <details class="certificate-item">
+
+
+                    <summary>
+
+                        <span class="cert-number">
+                            16
+                        </span>
+
+                        <span class="cert-name">
+                            IgniteX – 1.0
+                        </span>
+
+                        <span class="cert-provider">
+                            Wadhwani Foundation
+                        </span>
+
+                        <span class="view-cert">
+                            VIEW CERTIFICATE +
+                        </span>
+
+                    </summary>
+
+
+                    <div class="certificate-details">
+
+
+                        <div class="certificate-preview">
+
+                            <img
+                                src="images/certificates/16-ignitex.jpg"
+                                alt="IgniteX certificate"
+                            >
+
+                        </div>
+
+
+                        <div class="certificate-info">
+
+                            <div class="certificate-info-label">
+                                16 / CREDENTIAL
+                            </div>
+
+                            <h3>
+                                IgniteX – 1.0
+                            </h3>
+
+                            <p>
+                                Training covering ideation,
+                                prototyping, business modeling
+                                and financial planning.
+                            </p>
+
+                            <p>
+                                Wadhwani Foundation · April 2025
+                            </p>
+
+                            <p>
+                                42 hours of training.
+                            </p>
+
+
+                            <div class="credential-id">
+
+                                <span>
+                                    Credential ID
+                                </span>
+
+                                <strong>
+                                    67f4e657eeacc2785e0db944
+                                </strong>
+
+                            </div>
+
+
+                            <a
+                                class="credential-link"
+                                href="https://web.certificate.wfglobal.org/en/certificate?certificateId=67f4e657eeacc2785e0db944"
+                                target="_blank"
+                                rel="noopener"
+                            >
+                                VERIFY CREDENTIAL →
+                            </a>
+
+                        </div>
+
+
+                    </div>
+
+                </details>
+
+
+
+                <!-- =================================================
+                     17
+                ================================================== -->
+
+                <details class="certificate-item">
+
+
+                    <summary>
+
+                        <span class="cert-number">
+                            17
+                        </span>
+
+                        <span class="cert-name">
+                            Pandas
+                        </span>
+
+                        <span class="cert-provider">
+                            Kaggle
+                        </span>
+
+                        <span class="view-cert">
+                            VIEW CERTIFICATE +
+                        </span>
+
+                    </summary>
+
+
+                    <div class="certificate-details">
+
+
+                        <div class="certificate-preview">
+
+                            <img
+                                src="images/certificates/17-pandas.jpg"
+                                alt="Pandas certificate"
+                            >
+
+                        </div>
+
+
+                        <div class="certificate-info">
+
+                            <div class="certificate-info-label">
+                                17 / CREDENTIAL
+                            </div>
+
+                            <h3>
+                                Pandas
+                            </h3>
+
+                            <p>
+                                Certificate of completion awarded
+                                by Kaggle.
+                            </p>
+
+                            <p>
+                                Issued July 2026.
+                            </p>
+
+
+                            <a
+                                class="credential-link"
+                                href="https://www.kaggle.com/learn/certification/heywhatsup2005/pandas"
+                                target="_blank"
+                                rel="noopener"
+                            >
+                                VERIFY CREDENTIAL →
+                            </a>
+
+                        </div>
+
+
+                    </div>
+
+                </details>
+
+
+
+                <!-- =================================================
+                     18
+                ================================================== -->
+
+                <details class="certificate-item">
+
+
+                    <summary>
+
+                        <span class="cert-number">
+                            18
+                        </span>
+
+                        <span class="cert-name">
+                            Deep Learning Specialization
+                        </span>
+
+                        <span class="cert-provider">
+                            DeepLearning.AI
+                        </span>
+
+                        <span class="view-cert">
+                            VIEW CERTIFICATE +
+                        </span>
+
+                    </summary>
+
+
+                    <div class="certificate-details">
+
+
+                        <div class="certificate-preview">
+
+                            <img
+                                src="images/certificates/18-deep-learning.jpg"
+                                alt="Deep Learning Specialization certificate"
+                            >
+
+                        </div>
+
+
+                        <div class="certificate-info">
+
+                            <div class="certificate-info-label">
+                                18 / CREDENTIAL
+                            </div>
+
+                            <h3>
+                                Deep Learning Specialization
+                            </h3>
+
+                            <p>
+                                DeepLearning.AI
+                            </p>
+
+                            <p>
+                                Completed September 2026.
+                            </p>
+
+
+                            <a
+                                class="credential-link"
+                                href="https://www.coursera.org/account/accomplishments/specialization/K9UBID1FNS1R"
+                                target="_blank"
+                                rel="noopener"
+                            >
+                                VIEW CREDENTIAL →
+                            </a>
+
+                        </div>
+
+
+                    </div>
+
+                </details>
+
+
+
+                <!-- =================================================
+                     19
+                ================================================== -->
+
+                <details class="certificate-item">
+
+
+                    <summary>
+
+                        <span class="cert-number">
+                            19
+                        </span>
+
+                        <span class="cert-name">
+                            Microsoft Power BI Data Analyst
+                            Professional Certificate
+                        </span>
+
+                        <span class="cert-provider">
+                            Microsoft
+                        </span>
+
+                        <span class="view-cert">
+                            VIEW CERTIFICATE +
+                        </span>
+
+                    </summary>
+
+
+                    <div class="certificate-details">
+
+
+                        <div class="certificate-preview">
+
+                            <img
+                                src="images/certificates/19-power-bi.jpg"
+                                alt="Microsoft Power BI Data Analyst Professional Certificate"
+                            >
+
+                        </div>
+
+
+                        <div class="certificate-info">
+
+                            <div class="certificate-info-label">
+                                19 / CREDENTIAL
+                            </div>
+
+                            <h3>
+                                Microsoft Power BI
+                            </h3>
+
+                            <p>
+                                Microsoft Power BI Data Analyst
+                                Professional Certificate.
+                            </p>
+
+                            <p>
+                                Completed August 2026.
+                            </p>
+
+
+                            <a
+                                class="credential-link"
+                                href="https://www.coursera.org/account/accomplishments/specialization/428PZ7LI3N52"
+                                target="_blank"
+                                rel="noopener"
+                            >
+                                VIEW CREDENTIAL →
+                            </a>
+
+                        </div>
+
+
+                    </div>
+
+                </details>
+
+
+
+                <!-- =================================================
+                     20
+                ================================================== -->
+
+                <details class="certificate-item">
+
+
+                    <summary>
+
+                        <span class="cert-number">
+                            20
+                        </span>
+
+                        <span class="cert-name">
+                            Machine Learning Specialization
+                        </span>
+
+                        <span class="cert-provider">
+                            DeepLearning.AI · Stanford Online
+                        </span>
+
+                        <span class="view-cert">
+                            VIEW CERTIFICATE +
+                        </span>
+
+                    </summary>
+
+
+                    <div class="certificate-details">
+
+
+                        <div class="certificate-preview">
+
+                            <img
+                                src="images/certificates/20-machine-learning.jpg"
+                                alt="Machine Learning Specialization certificate"
+                            >
+
+                        </div>
+
+
+                        <div class="certificate-info">
+
+                            <div class="certificate-info-label">
+                                20 / CREDENTIAL
+                            </div>
+
+                            <h3>
+                                Machine Learning
+                            </h3>
+
+                            <p>
+                                Machine Learning Specialization
+                                by DeepLearning.AI and Stanford Online.
+                            </p>
+
+                            <p>
+                                Completed August 2026.
+                            </p>
+
+
+                            <a
+                                class="credential-link"
+                                href="https://www.coursera.org/account/accomplishments/specialization/FNV8QZEAQD8U"
+                                target="_blank"
+                                rel="noopener"
+                            >
+                                VIEW CREDENTIAL →
+                            </a>
+
+                        </div>
+
+
+                    </div>
+
+                </details>
+
+
+
+                <!-- =================================================
+                     21
+                ================================================== -->
+
+                <details class="certificate-item">
+
+
+                    <summary>
+
+                        <span class="cert-number">
+                            21
+                        </span>
+
+                        <span class="cert-name">
+                            AI for Healthcare Systems
+                            Specialization
+                        </span>
+
+                        <span class="cert-provider">
+                            University of Colorado System
+                        </span>
+
+                        <span class="view-cert">
+                            VIEW CERTIFICATE +
+                        </span>
+
+                    </summary>
+
+
+                    <div class="certificate-details">
+
+
+                        <div class="certificate-preview">
+
+                            <img
+                                src="images/certificates/21-ai-healthcare.jpg"
+                                alt="AI for Healthcare Systems Specialization certificate"
+                            >
+
+                        </div>
+
+
+                        <div class="certificate-info">
+
+                            <div class="certificate-info-label">
+                                21 / CREDENTIAL
+                            </div>
+
+                            <h3>
+                                AI for Healthcare
+                            </h3>
+
+                            <p>
+                                AI for Healthcare Systems
+                                Specialization.
+                            </p>
+
+                            <p>
+                                University of Colorado System.
+                            </p>
+
+                            <p>
+                                Completed August 2026.
+                            </p>
+
+
+                            <a
+                                class="credential-link"
+                                href="https://www.coursera.org/account/accomplishments/specialization/D8NLCTNST05A"
+                                target="_blank"
+                                rel="noopener"
+                            >
+                                VIEW CREDENTIAL →
+                            </a>
+
+                        </div>
+
+
+                    </div>
+
+                </details>
+
+
+
+                <!-- =================================================
+                     22
+                ================================================== -->
+
+                <details class="certificate-item">
+
+
+                    <summary>
+
+                        <span class="cert-number">
+                            22
+                        </span>
+
+                        <span class="cert-name">
+                            IBM DevOps, Cloud, and Agile
+                            Foundations Specialization
+                        </span>
+
+                        <span class="cert-provider">
+                            IBM
+                        </span>
+
+                        <span class="view-cert">
+                            VIEW CERTIFICATE +
+                        </span>
+
+                    </summary>
+
+
+                    <div class="certificate-details">
+
+
+                        <div class="certificate-preview">
+
+                            <img
+                                src="images/certificates/22-ibm-devops-cloud.jpg"
+                                alt="IBM DevOps Cloud and Agile Foundations Specialization certificate"
+                            >
+
+                        </div>
+
+
+                        <div class="certificate-info">
+
+                            <div class="certificate-info-label">
+                                22 / CREDENTIAL
+                            </div>
+
+                            <h3>
+                                DevOps, Cloud & Agile
+                            </h3>
+
+                            <p>
+                                IBM DevOps, Cloud, and Agile
+                                Foundations Specialization.
+                            </p>
+
+                            <p>
+                                IBM · Completed August 2026.
+                            </p>
+
+
+                            <a
+                                class="credential-link"
+                                href="https://www.coursera.org/account/accomplishments/specialization/W51RSSPH4NRX"
+                                target="_blank"
+                                rel="noopener"
+                            >
+                                VIEW CREDENTIAL →
+                            </a>
+
+                        </div>
+
+
+                    </div>
+
+                </details>
+
+
+            </div>
+
+
+        </section>
+
+
+
+        <!-- =====================================================
+             CLOSING
+        ====================================================== -->
+
+        <section class="cert-closing">
+
+
+            <div class="closing-label">
+                22 CREDENTIALS / ONE CONTINUOUS JOURNEY
+            </div>
+
+
+            <h2>
+
+                <span class="normal">
+                    KEEP
+                </span>
+
+                <span class="italic">
+                    LEARNING.
+                </span>
+
+                <span class="normal">
+                    KEEP
+                </span>
+
+                <span class="italic">
+                    BUILDING.
+                </span>
+
+            </h2>
+
+
+            <p class="closing-text">
+
+                Every certification is another step in building
+                a broader understanding of technology — from
+                programming and data to artificial intelligence,
+                analytics, cloud and beyond.
+
+            </p>
+
+
+        </section>
+
+
+    </main>
+
+
+
+    <!-- =====================================================
+         FOOTER
+    ====================================================== -->
+
+    <footer>
+
+        <span>
+            © 2026 Jayanti
+        </span>
+
+        <a href="contact.html">
+            GET IN TOUCH →
+        </a>
+
+    </footer>
+
+
+</body>
+
+</html>

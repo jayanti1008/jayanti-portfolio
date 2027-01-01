@@ -1,0 +1,1044 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Hackathons | Jayanti</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --cream: #f4ecdf;
+            --cream-dark: #e9dccb;
+            --burgundy: #641d2d;
+            --burgundy-dark: #45121f;
+            --brown: #241c19;
+            --brown-light: #665850;
+            --line: #b9a99a;
+            --white: #fffaf3;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background: var(--cream);
+            color: var(--brown);
+            font-family: Arial, Helvetica, sans-serif;
+            overflow-x: hidden;
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        img {
+            display: block;
+            max-width: 100%;
+        }
+
+        /* =========================
+           HEADER
+        ========================= */
+
+        header {
+            width: 100%;
+            padding: 28px 5vw;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid var(--line);
+            position: relative;
+            z-index: 10;
+        }
+
+        .logo {
+            font-family: Georgia, "Times New Roman", serif;
+            font-size: 27px;
+            font-weight: bold;
+            letter-spacing: -1px;
+            color: var(--burgundy);
+        }
+
+        nav {
+            display: flex;
+            align-items: center;
+            gap: 28px;
+        }
+
+        nav a {
+            font-size: 12px;
+            font-weight: bold;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            position: relative;
+            transition: color 0.3s ease;
+        }
+
+        nav a::after {
+            content: "";
+            position: absolute;
+            left: 0;
+            bottom: -7px;
+            width: 0;
+            height: 2px;
+            background: var(--burgundy);
+            transition: width 0.3s ease;
+        }
+
+        nav a:hover {
+            color: var(--burgundy);
+        }
+
+        nav a:hover::after {
+            width: 100%;
+        }
+
+        /* =========================
+           HERO
+        ========================= */
+
+        .hero {
+            min-height: 78vh;
+            padding: 80px 5vw 70px;
+            display: grid;
+            grid-template-columns: minmax(0, 1fr) 380px;
+            align-items: center;
+            gap: 55px;
+            border-bottom: 1px solid var(--line);
+        }
+
+        .hero-left {
+            position: relative;
+        }
+
+        .hero-number {
+            font-size: 12px;
+            font-weight: bold;
+            letter-spacing: 3px;
+            color: var(--burgundy);
+            margin-bottom: 25px;
+        }
+
+        .hero h1 {
+            font-family: Georgia, "Times New Roman", serif;
+            font-size: clamp(48px, 6vw, 105px);
+            line-height: 0.82;
+            letter-spacing: -5px;
+            color: var(--burgundy);
+            max-width: 100%;
+        }
+
+        .hero h1 span {
+            display: block;
+            margin-left: 8%;
+            color: var(--brown);
+            max-width: 100%;
+        }
+
+        .hero-description {
+            max-width: 480px;
+            margin: 50px 0 0 13%;
+            font-size: 15px;
+            line-height: 1.8;
+            color: var(--brown-light);
+        }
+
+        .hero-side {
+            width: 100%;
+            min-width: 0;
+            min-height: 430px;
+            background: var(--burgundy);
+            color: var(--white);
+            padding: 45px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero-side::before {
+            content: "02";
+            position: absolute;
+            right: -10px;
+            top: -55px;
+            font-family: Georgia, "Times New Roman", serif;
+            font-size: 230px;
+            line-height: 1;
+            opacity: 0.08;
+        }
+
+        .hero-side-label {
+            font-size: 11px;
+            letter-spacing: 3px;
+            font-weight: bold;
+        }
+
+        .hero-side h2 {
+            font-family: Georgia, "Times New Roman", serif;
+            font-size: clamp(42px, 4.2vw, 58px);
+            line-height: 0.92;
+            letter-spacing: -2px;
+            position: relative;
+            z-index: 2;
+            max-width: 100%;
+            overflow-wrap: break-word;
+        }
+
+        .hero-side p {
+            max-width: 350px;
+            font-size: 14px;
+            line-height: 1.7;
+            opacity: 0.85;
+            position: relative;
+            z-index: 2;
+        }
+
+        /* =========================
+           INTRO
+        ========================= */
+
+        .intro {
+            padding: 70px 5vw;
+            display: grid;
+            grid-template-columns: 0.7fr 1.3fr;
+            gap: 80px;
+            border-bottom: 1px solid var(--line);
+        }
+
+        .intro-label {
+            font-size: 11px;
+            font-weight: bold;
+            letter-spacing: 3px;
+            color: var(--burgundy);
+        }
+
+        .intro-text {
+            max-width: 850px;
+        }
+
+        .intro-text h2 {
+            font-family: Georgia, "Times New Roman", serif;
+            font-size: clamp(38px, 5vw, 70px);
+            line-height: 1;
+            font-weight: normal;
+            margin-bottom: 25px;
+        }
+
+        .intro-text p {
+            font-size: 16px;
+            line-height: 1.8;
+            max-width: 720px;
+            color: var(--brown-light);
+        }
+
+        /* =========================
+           HACKATHON SECTION
+        ========================= */
+
+        .hackathons {
+            padding: 90px 5vw;
+        }
+
+        .hackathon {
+            display: grid;
+            grid-template-columns: 0.8fr 1.2fr;
+            gap: 70px;
+            padding: 80px 0;
+            border-bottom: 1px solid var(--line);
+        }
+
+        .hackathon:first-child {
+            padding-top: 20px;
+        }
+
+        .hackathon:nth-child(even) {
+            grid-template-columns: 1.2fr 0.8fr;
+        }
+
+        .hackathon:nth-child(even) .hackathon-image {
+            order: 2;
+        }
+
+        .hackathon:nth-child(even) .hackathon-content {
+            order: 1;
+        }
+
+        /* =========================
+           CERTIFICATE IMAGE
+        ========================= */
+
+        .hackathon-image {
+            position: relative;
+        }
+
+        .image-frame {
+            background: var(--cream-dark);
+            padding: 18px;
+            position: relative;
+            transition: transform 0.4s ease;
+        }
+
+        .image-frame::before {
+            content: "";
+            position: absolute;
+            top: -14px;
+            left: -14px;
+            width: 75px;
+            height: 75px;
+            border-top: 2px solid var(--burgundy);
+            border-left: 2px solid var(--burgundy);
+        }
+
+        .image-frame::after {
+            content: "";
+            position: absolute;
+            right: -14px;
+            bottom: -14px;
+            width: 75px;
+            height: 75px;
+            border-right: 2px solid var(--burgundy);
+            border-bottom: 2px solid var(--burgundy);
+        }
+
+        .image-frame:hover {
+            transform: translateY(-8px) rotate(-0.5deg);
+        }
+
+        .image-frame img {
+            width: 100%;
+            height: auto;
+            background: white;
+        }
+
+        /* =========================
+           HACKATHON CONTENT
+        ========================= */
+
+        .hackathon-content {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            padding: 20px 0;
+        }
+
+        .hackathon-number {
+            font-family: Georgia, "Times New Roman", serif;
+            font-size: 22px;
+            color: var(--burgundy);
+            margin-bottom: 18px;
+        }
+
+        .hackathon-content h2 {
+            font-family: Georgia, "Times New Roman", serif;
+            font-size: clamp(45px, 6vw, 85px);
+            line-height: 0.9;
+            letter-spacing: -3px;
+            color: var(--brown);
+            margin-bottom: 30px;
+        }
+
+        .hackathon-content h2 span {
+            color: var(--burgundy);
+        }
+
+        .hackathon-meta {
+            border-top: 1px solid var(--line);
+            border-bottom: 1px solid var(--line);
+            margin-bottom: 30px;
+        }
+
+        .meta-row {
+            display: flex;
+            justify-content: space-between;
+            gap: 25px;
+            padding: 15px 0;
+            border-bottom: 1px solid rgba(185, 169, 154, 0.55);
+        }
+
+        .meta-row:last-child {
+            border-bottom: none;
+        }
+
+        .meta-label {
+            font-size: 10px;
+            letter-spacing: 2px;
+            font-weight: bold;
+            color: var(--burgundy);
+            text-transform: uppercase;
+        }
+
+        .meta-value {
+            font-size: 13px;
+            text-align: right;
+            max-width: 65%;
+            line-height: 1.5;
+        }
+
+        .hackathon-description {
+            font-size: 15px;
+            line-height: 1.8;
+            color: var(--brown-light);
+            max-width: 600px;
+        }
+
+        /* =========================
+           TOP 30 HIGHLIGHT
+        ========================= */
+
+        .achievement {
+            margin-top: 35px;
+            display: inline-flex;
+            align-items: center;
+            gap: 18px;
+            width: fit-content;
+            padding: 18px 25px;
+            background: var(--burgundy);
+            color: var(--white);
+        }
+
+        .achievement-number {
+            font-family: Georgia, "Times New Roman", serif;
+            font-size: 45px;
+            line-height: 1;
+        }
+
+        .achievement-text {
+            font-size: 10px;
+            line-height: 1.5;
+            letter-spacing: 1.5px;
+            font-weight: bold;
+            text-transform: uppercase;
+        }
+
+        /* =========================
+           BOTTOM STATEMENT
+        ========================= */
+
+        .closing {
+            padding: 120px 5vw;
+            background: var(--burgundy);
+            color: var(--white);
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .closing::before {
+            content: "HACK";
+            position: absolute;
+            left: -20px;
+            bottom: -75px;
+            font-family: Georgia, "Times New Roman", serif;
+            font-size: 220px;
+            opacity: 0.06;
+            white-space: nowrap;
+        }
+
+        .closing p {
+            font-size: 11px;
+            letter-spacing: 4px;
+            font-weight: bold;
+            margin-bottom: 30px;
+            position: relative;
+        }
+
+        .closing h2 {
+            font-family: Georgia, "Times New Roman", serif;
+            font-size: clamp(50px, 8vw, 115px);
+            line-height: 0.9;
+            font-weight: normal;
+            position: relative;
+        }
+
+        .closing h2 span {
+            display: block;
+            margin-left: 12%;
+        }
+
+        /* =========================
+           FOOTER
+        ========================= */
+
+        footer {
+            padding: 28px 5vw;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-top: 1px solid var(--line);
+            font-size: 11px;
+            letter-spacing: 1px;
+        }
+
+        footer span {
+            color: var(--brown-light);
+        }
+
+        /* =========================
+           TABLET
+        ========================= */
+
+        @media (max-width: 950px) {
+
+            header {
+                padding: 24px 5vw;
+            }
+
+            nav {
+                gap: 15px;
+            }
+
+            nav a {
+                font-size: 10px;
+            }
+
+            .hero {
+                grid-template-columns: 1fr;
+                min-height: auto;
+                padding-top: 70px;
+            }
+
+            .hero-side {
+                min-height: 330px;
+            }
+
+            .intro {
+                grid-template-columns: 1fr;
+                gap: 25px;
+            }
+
+            .hackathon,
+            .hackathon:nth-child(even) {
+                grid-template-columns: 1fr;
+                gap: 50px;
+            }
+
+            .hackathon:nth-child(even) .hackathon-image {
+                order: 1;
+            }
+
+            .hackathon:nth-child(even) .hackathon-content {
+                order: 2;
+            }
+
+            .hackathon-content h2 {
+                font-size: clamp(50px, 9vw, 80px);
+            }
+        }
+
+        /* =========================
+           MOBILE
+        ========================= */
+
+        @media (max-width: 700px) {
+
+            header {
+                padding: 20px 6vw;
+                flex-direction: column;
+                gap: 20px;
+            }
+
+            .logo {
+                font-size: 24px;
+            }
+
+            nav {
+                width: 100%;
+                justify-content: center;
+                flex-wrap: wrap;
+                gap: 12px 18px;
+            }
+
+            nav a {
+                font-size: 9px;
+                letter-spacing: 1px;
+            }
+
+            .hero {
+                padding: 55px 6vw 50px;
+                gap: 45px;
+            }
+
+            .hero h1 {
+                font-size: clamp(60px, 18vw, 100px);
+                letter-spacing: -4px;
+            }
+
+            .hero h1 span {
+                margin-left: 8%;
+            }
+
+            .hero-description {
+                margin-left: 8%;
+                margin-top: 35px;
+                font-size: 14px;
+            }
+
+            .hero-side {
+                min-height: 300px;
+                padding: 30px;
+            }
+
+            .hero-side h2 {
+                font-size: 52px;
+            }
+
+            .intro {
+                padding: 55px 6vw;
+                gap: 20px;
+            }
+
+            .intro-text h2 {
+                font-size: 42px;
+            }
+
+            .intro-text p {
+                font-size: 14px;
+            }
+
+            .hackathons {
+                padding: 60px 6vw;
+            }
+
+            .hackathon,
+            .hackathon:first-child {
+                padding: 55px 0;
+                gap: 40px;
+            }
+
+            .image-frame {
+                padding: 10px;
+            }
+
+            .image-frame::before,
+            .image-frame::after {
+                width: 45px;
+                height: 45px;
+            }
+
+            .hackathon-content h2 {
+                font-size: 52px;
+                letter-spacing: -2px;
+            }
+
+            .meta-row {
+                flex-direction: column;
+                gap: 6px;
+            }
+
+            .meta-value {
+                max-width: 100%;
+                text-align: left;
+            }
+
+            .hackathon-description {
+                font-size: 14px;
+            }
+
+            .achievement {
+                width: 100%;
+            }
+
+            .closing {
+                padding: 80px 6vw;
+            }
+
+            .closing h2 {
+                font-size: 58px;
+            }
+
+            footer {
+                padding: 22px 6vw;
+                flex-direction: column;
+                gap: 10px;
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- =========================
+         HEADER
+    ========================== -->
+
+    <header>
+
+        <a href="index.html" class="logo">
+            JAYANTI.
+        </a>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="skills.html">Skills</a>
+            <a href="certifications.html">Certifications</a>
+            <a href="hackathons.html">Hackathons</a>
+            <a href="hobbies.html">Hobbies</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+
+    </header>
+
+
+    <!-- =========================
+         HERO
+    ========================== -->
+
+    <section class="hero">
+
+        <div class="hero-left">
+
+            <div class="hero-number">
+                05 / EXPERIENCE
+            </div>
+
+            <h1>
+                HACK<span>ATHONS.</span>
+            </h1>
+
+            <p class="hero-description">
+                Experiences built around collaboration, problem-solving,
+                experimentation and learning through technology.
+            </p>
+
+        </div>
+
+
+        <div class="hero-side">
+
+            <div class="hero-side-label">
+                PARTICIPATION / ACHIEVEMENT
+            </div>
+
+            <h2>
+                BUILD.<br>
+                CREATE.<br>
+                COMPETE.
+            </h2>
+
+            <p>
+                Two hackathon experiences that gave me opportunities to
+                work with teams, explore ideas and challenge myself in
+                technology-focused environments.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         INTRO
+    ========================== -->
+
+    <section class="intro">
+
+        <div class="intro-label">
+            HACKATHON JOURNEY
+        </div>
+
+        <div class="intro-text">
+
+            <h2>
+                Learning beyond<br>
+                the classroom.
+            </h2>
+
+            <p>
+                Hackathons have given me the opportunity to step outside
+                regular coursework and experience technology through
+                collaboration, problem-solving and rapid experimentation.
+                Each event has been a chance to learn, participate and grow
+                as a technology student.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         HACKATHONS
+    ========================== -->
+
+    <main class="hackathons">
+
+
+        <!-- =====================
+             HACC-IT 2.0
+        ====================== -->
+
+        <article class="hackathon">
+
+            <div class="hackathon-image">
+
+                <div class="image-frame">
+
+                    <img
+                        src="images/hackathons/hacc-it-2.jpg"
+                        alt="HACC-IT 2.0 Hackathon Certificate"
+                    >
+
+                </div>
+
+            </div>
+
+
+            <div class="hackathon-content">
+
+                <div class="hackathon-number">
+                    01
+                </div>
+
+                <h2>
+                    HACC-IT <span>2.0</span>
+                </h2>
+
+
+                <div class="hackathon-meta">
+
+                    <div class="meta-row">
+
+                        <span class="meta-label">
+                            Event
+                        </span>
+
+                        <span class="meta-value">
+                            HACC-IT 2.0 Hackathon
+                        </span>
+
+                    </div>
+
+
+                    <div class="meta-row">
+
+                        <span class="meta-label">
+                            Organizer
+                        </span>
+
+                        <span class="meta-value">
+                            Hackathon and Coding Club (HACC)
+                        </span>
+
+                    </div>
+
+
+                    <div class="meta-row">
+
+                        <span class="meta-label">
+                            Institution
+                        </span>
+
+                        <span class="meta-value">
+                            School of Computing & Information Technology,
+                            REVA University
+                        </span>
+
+                    </div>
+
+
+                    <div class="meta-row">
+
+                        <span class="meta-label">
+                            Date
+                        </span>
+
+                        <span class="meta-value">
+                            September 24–25, 2025
+                        </span>
+
+                    </div>
+
+
+                    <div class="meta-row">
+
+                        <span class="meta-label">
+                            Team
+                        </span>
+
+                        <span class="meta-value">
+                            CREDX
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+                <p class="hackathon-description">
+                    Participated in HACC-IT 2.0 Hackathon as a member of
+                    team CREDX. The event was organized by the Hackathon
+                    and Coding Club of the School of Computing &
+                    Information Technology at REVA University.
+                </p>
+
+            </div>
+
+        </article>
+
+
+
+        <!-- =====================
+             HACKSPRINT
+        ====================== -->
+
+        <article class="hackathon">
+
+            <div class="hackathon-image">
+
+                <div class="image-frame">
+
+                    <img
+                        src="images/hackathons/hacksprint.jpg"
+                        alt="HackSprint Certificate of Participation"
+                    >
+
+                </div>
+
+            </div>
+
+
+            <div class="hackathon-content">
+
+                <div class="hackathon-number">
+                    02
+                </div>
+
+                <h2>
+                    HACK<span>SPRINT.</span>
+                </h2>
+
+
+                <div class="hackathon-meta">
+
+                    <div class="meta-row">
+
+                        <span class="meta-label">
+                            Event
+                        </span>
+
+                        <span class="meta-value">
+                            HackSprint
+                        </span>
+
+                    </div>
+
+
+                    <div class="meta-row">
+
+                        <span class="meta-label">
+                            Organizer
+                        </span>
+
+                        <span class="meta-value">
+                            Dev/Track
+                        </span>
+
+                    </div>
+
+
+                    <div class="meta-row">
+
+                        <span class="meta-label">
+                            Organizations
+                        </span>
+
+                        <span class="meta-value">
+                            Dev/Track · MSW · Shardeum · REVA University
+                        </span>
+
+                    </div>
+
+
+                    <div class="meta-row">
+
+                        <span class="meta-label">
+                            Certificate
+                        </span>
+
+                        <span class="meta-value">
+                            Certificate of Participation
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+                <p class="hackathon-description">
+                    Participated in HackSprint and secured a position
+                    among the Top 30 participants. The experience
+                    highlighted dedication to learning, growth within
+                    the technology community and participation in a
+                    competitive hackathon environment.
+                </p>
+
+
+                <div class="achievement">
+
+                    <div class="achievement-number">
+                        30
+                    </div>
+
+                    <div class="achievement-text">
+                        TOP 30<br>
+                        POSITION
+                    </div>
+
+                </div>
+
+            </div>
+
+        </article>
+
+    </main>
+
+
+    <!-- =========================
+         CLOSING
+    ========================== -->
+
+    <section class="closing">
+
+        <p>
+            MORE TO BUILD
+        </p>
+
+        <h2>
+            LEARN.<br>
+            <span>BUILD.</span>
+            PARTICIPATE.
+        </h2>
+
+    </section>
+
+
+    <!-- =========================
+         FOOTER
+    ========================== -->
+
+    <footer>
+
+        <span>
+            © 2026 Jayanti
+        </span>
+
+        <span>
+            B.Tech · Information Science & Engineering
+        </span>
+
+    </footer>
+
+</body>
+</html>

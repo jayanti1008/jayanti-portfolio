@@ -1,0 +1,1081 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Hobbies & Interests | Jayanti</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --cream: #f4ecdf;
+            --cream-dark: #e9dccb;
+            --burgundy: #641d2d;
+            --burgundy-dark: #45121f;
+            --brown: #241c19;
+            --brown-light: #665850;
+            --line: #b9a99a;
+            --white: #fffaf3;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background: var(--cream);
+            color: var(--brown);
+            font-family: Arial, Helvetica, sans-serif;
+            overflow-x: hidden;
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        /* =========================
+           HEADER
+        ========================== */
+
+        header {
+            width: 100%;
+            padding: 28px 5vw;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid var(--line);
+            position: relative;
+            z-index: 10;
+        }
+
+        .logo {
+            font-family: Georgia, "Times New Roman", serif;
+            font-size: 27px;
+            font-weight: bold;
+            letter-spacing: -1px;
+            color: var(--burgundy);
+        }
+
+        nav {
+            display: flex;
+            align-items: center;
+            gap: 28px;
+        }
+
+        nav a {
+            font-size: 12px;
+            font-weight: bold;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            position: relative;
+            transition: color 0.3s ease;
+        }
+
+        nav a::after {
+            content: "";
+            position: absolute;
+            left: 0;
+            bottom: -7px;
+            width: 0;
+            height: 2px;
+            background: var(--burgundy);
+            transition: width 0.3s ease;
+        }
+
+        nav a:hover {
+            color: var(--burgundy);
+        }
+
+        nav a:hover::after {
+            width: 100%;
+        }
+
+        /* =========================
+           HERO
+        ========================== */
+
+        .hero {
+            min-height: 76vh;
+            padding: 80px 5vw 70px;
+            display: grid;
+            grid-template-columns: minmax(0, 1fr) 380px;
+            align-items: center;
+            gap: 55px;
+            border-bottom: 1px solid var(--line);
+        }
+
+        .hero-number {
+            font-size: 12px;
+            font-weight: bold;
+            letter-spacing: 3px;
+            color: var(--burgundy);
+            margin-bottom: 25px;
+        }
+
+        .hero h1 {
+            font-family: Georgia, "Times New Roman", serif;
+            font-size: clamp(48px, 6vw, 100px);
+            line-height: 0.82;
+            letter-spacing: -5px;
+            color: var(--burgundy);
+            max-width: 100%;
+        }
+
+        .hero h1 span {
+            display: block;
+            margin-left: 8%;
+            color: var(--brown);
+            max-width: 100%;
+        }
+
+        .hero-description {
+            max-width: 510px;
+            margin: 50px 0 0 13%;
+            font-size: 15px;
+            line-height: 1.8;
+            color: var(--brown-light);
+        }
+
+        .hero-side {
+            width: 100%;
+            min-width: 0;
+            min-height: 430px;
+            background: var(--burgundy);
+            color: var(--white);
+            padding: 45px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero-side::before {
+            content: "28";
+            position: absolute;
+            right: -15px;
+            top: -55px;
+            font-family: Georgia, "Times New Roman", serif;
+            font-size: 230px;
+            line-height: 1;
+            opacity: 0.08;
+        }
+
+        .hero-side-label {
+            font-size: 11px;
+            letter-spacing: 3px;
+            font-weight: bold;
+        }
+
+        .hero-side h2 {
+            font-family: Georgia, "Times New Roman", serif;
+            font-size: clamp(42px, 4.2vw, 58px);
+            line-height: 0.92;
+            letter-spacing: -2px;
+            position: relative;
+            z-index: 2;
+            max-width: 100%;
+            overflow-wrap: break-word;
+        }
+
+        .hero-side p {
+            max-width: 360px;
+            font-size: 14px;
+            line-height: 1.7;
+            opacity: 0.85;
+            position: relative;
+            z-index: 2;
+        }
+
+        /* =========================
+           INTRO
+        ========================== */
+
+        .intro {
+            padding: 75px 5vw;
+            display: grid;
+            grid-template-columns: 0.7fr 1.3fr;
+            gap: 80px;
+            border-bottom: 1px solid var(--line);
+        }
+
+        .intro-label {
+            font-size: 11px;
+            font-weight: bold;
+            letter-spacing: 3px;
+            color: var(--burgundy);
+        }
+
+        .intro-text h2 {
+            font-family: Georgia, "Times New Roman", serif;
+            font-size: clamp(40px, 5vw, 72px);
+            line-height: 0.98;
+            font-weight: normal;
+            margin-bottom: 25px;
+        }
+
+        .intro-text p {
+            max-width: 750px;
+            font-size: 16px;
+            line-height: 1.8;
+            color: var(--brown-light);
+        }
+
+        /* =========================
+           HOBBY CATEGORIES
+        ========================== */
+
+        .hobbies {
+            padding: 90px 5vw;
+        }
+
+        .category {
+            padding: 75px 0;
+            border-bottom: 1px solid var(--line);
+            display: grid;
+            grid-template-columns: 0.65fr 1.35fr;
+            gap: 70px;
+            position: relative;
+        }
+
+        .category:first-child {
+            padding-top: 10px;
+        }
+
+        .category:nth-child(even) {
+            grid-template-columns: 1.35fr 0.65fr;
+        }
+
+        .category:nth-child(even) .category-title {
+            order: 2;
+        }
+
+        .category:nth-child(even) .hobby-list {
+            order: 1;
+        }
+
+        /* =========================
+           CATEGORY TITLE
+        ========================== */
+
+        .category-title {
+            position: relative;
+        }
+
+        .category-number {
+            font-family: Georgia, "Times New Roman", serif;
+            font-size: 20px;
+            color: var(--burgundy);
+            margin-bottom: 20px;
+        }
+
+        .category-title h2 {
+            font-family: Georgia, "Times New Roman", serif;
+            font-size: clamp(50px, 6vw, 90px);
+            line-height: 0.88;
+            letter-spacing: -4px;
+            color: var(--brown);
+        }
+
+        .category-title h2 span {
+            display: block;
+            color: var(--burgundy);
+        }
+
+        .category-title p {
+            margin-top: 35px;
+            max-width: 300px;
+            font-size: 13px;
+            line-height: 1.7;
+            color: var(--brown-light);
+        }
+
+        /* =========================
+           HOBBY LIST
+        ========================== */
+
+        .hobby-list {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 18px;
+            align-content: center;
+        }
+
+        .hobby {
+            min-height: 115px;
+            padding: 25px 28px;
+            background: var(--cream-dark);
+            border: 1px solid transparent;
+            display: flex;
+            align-items: center;
+            position: relative;
+            overflow: hidden;
+            transition:
+                transform 0.3s ease,
+                background 0.3s ease,
+                color 0.3s ease,
+                border-color 0.3s ease;
+        }
+
+        .hobby::before {
+            content: "";
+            position: absolute;
+            left: 0;
+            top: 0;
+            width: 5px;
+            height: 0;
+            background: var(--burgundy);
+            transition: height 0.3s ease;
+        }
+
+        .hobby:hover {
+            transform: translateY(-6px);
+            background: var(--burgundy);
+            color: var(--white);
+            border-color: var(--burgundy);
+        }
+
+        .hobby:hover::before {
+            height: 100%;
+        }
+
+        .hobby-number {
+            font-size: 10px;
+            letter-spacing: 2px;
+            font-weight: bold;
+            color: var(--burgundy);
+            min-width: 35px;
+            transition: color 0.3s ease;
+        }
+
+        .hobby:hover .hobby-number {
+            color: var(--white);
+        }
+
+        .hobby-name {
+            font-family: Georgia, "Times New Roman", serif;
+            font-size: clamp(20px, 2.1vw, 30px);
+            line-height: 1;
+        }
+
+        /* =========================
+           CATEGORY COLORS / DETAILS
+        ========================== */
+
+        .creative {
+            background: transparent;
+        }
+
+        .sports {
+            background: var(--cream-dark);
+            margin-left: -5vw;
+            margin-right: -5vw;
+            padding-left: 10vw;
+            padding-right: 10vw;
+        }
+
+        .sports .hobby {
+            background: var(--cream);
+        }
+
+        .lifestyle {
+            background: transparent;
+        }
+
+        .tech {
+            background: var(--cream-dark);
+            margin-left: -5vw;
+            margin-right: -5vw;
+            padding-left: 10vw;
+            padding-right: 10vw;
+        }
+
+        .tech .hobby {
+            background: var(--cream);
+        }
+
+        .growth {
+            background: transparent;
+        }
+
+        /* =========================
+           FINAL STATEMENT
+        ========================== */
+
+        .closing {
+            padding: 120px 5vw;
+            background: var(--burgundy);
+            color: var(--white);
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .closing::before {
+            content: "LIFE";
+            position: absolute;
+            left: -20px;
+            bottom: -75px;
+            font-family: Georgia, "Times New Roman", serif;
+            font-size: 240px;
+            opacity: 0.06;
+            white-space: nowrap;
+        }
+
+        .closing p {
+            font-size: 11px;
+            letter-spacing: 4px;
+            font-weight: bold;
+            margin-bottom: 30px;
+            position: relative;
+        }
+
+        .closing h2 {
+            font-family: Georgia, "Times New Roman", serif;
+            font-size: clamp(55px, 8vw, 120px);
+            line-height: 0.88;
+            font-weight: normal;
+            position: relative;
+        }
+
+        .closing h2 span {
+            display: block;
+            margin-left: 15%;
+        }
+
+        /* =========================
+           FOOTER
+        ========================== */
+
+        footer {
+            padding: 28px 5vw;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-top: 1px solid var(--line);
+            font-size: 11px;
+            letter-spacing: 1px;
+        }
+
+        footer span {
+            color: var(--brown-light);
+        }
+
+        /* =========================
+           TABLET
+        ========================== */
+
+        @media (max-width: 950px) {
+
+            .hero {
+                grid-template-columns: 1fr;
+                min-height: auto;
+            }
+
+            .hero-side {
+                min-height: 330px;
+            }
+
+            .intro {
+                grid-template-columns: 1fr;
+                gap: 25px;
+            }
+
+            .category,
+            .category:nth-child(even) {
+                grid-template-columns: 1fr;
+                gap: 45px;
+            }
+
+            .category:nth-child(even) .category-title,
+            .category:nth-child(even) .hobby-list {
+                order: initial;
+            }
+
+            .sports,
+            .tech {
+                margin-left: 0;
+                margin-right: 0;
+                padding-left: 0;
+                padding-right: 0;
+                background: transparent;
+            }
+
+            .sports .hobby,
+            .tech .hobby {
+                background: var(--cream-dark);
+            }
+        }
+
+        /* =========================
+           MOBILE
+        ========================== */
+
+        @media (max-width: 700px) {
+
+            header {
+                padding: 20px 6vw;
+                flex-direction: column;
+                gap: 20px;
+            }
+
+            .logo {
+                font-size: 24px;
+            }
+
+            nav {
+                width: 100%;
+                justify-content: center;
+                flex-wrap: wrap;
+                gap: 12px 18px;
+            }
+
+            nav a {
+                font-size: 9px;
+                letter-spacing: 1px;
+            }
+
+            .hero {
+                padding: 55px 6vw 50px;
+                gap: 45px;
+            }
+
+            .hero h1 {
+                font-size: clamp(60px, 18vw, 100px);
+                letter-spacing: -4px;
+            }
+
+            .hero h1 span {
+                margin-left: 8%;
+            }
+
+            .hero-description {
+                margin-left: 8%;
+                margin-top: 35px;
+                font-size: 14px;
+            }
+
+            .hero-side {
+                min-height: 310px;
+                padding: 30px;
+            }
+
+            .hero-side h2 {
+                font-size: 52px;
+            }
+
+            .intro {
+                padding: 55px 6vw;
+                gap: 20px;
+            }
+
+            .intro-text h2 {
+                font-size: 43px;
+            }
+
+            .intro-text p {
+                font-size: 14px;
+            }
+
+            .hobbies {
+                padding: 60px 6vw;
+            }
+
+            .category,
+            .category:first-child {
+                padding: 55px 0;
+                gap: 38px;
+            }
+
+            .category-title h2 {
+                font-size: 58px;
+                letter-spacing: -2px;
+            }
+
+            .category-title p {
+                margin-top: 25px;
+            }
+
+            .hobby-list {
+                grid-template-columns: 1fr;
+                gap: 12px;
+            }
+
+            .hobby {
+                min-height: 90px;
+                padding: 20px;
+            }
+
+            .hobby-name {
+                font-size: 24px;
+            }
+
+            .closing {
+                padding: 80px 6vw;
+            }
+
+            .closing h2 {
+                font-size: 58px;
+            }
+
+            footer {
+                padding: 22px 6vw;
+                flex-direction: column;
+                gap: 10px;
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- =========================
+         HEADER
+    ========================== -->
+
+    <header>
+
+        <a href="index.html" class="logo">
+            JAYANTI.
+        </a>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="skills.html">Skills</a>
+            <a href="certifications.html">Certifications</a>
+            <a href="hackathons.html">Hackathons</a>
+            <a href="hobbies.html">Hobbies</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+
+    </header>
+
+
+    <!-- =========================
+         HERO
+    ========================== -->
+
+    <section class="hero">
+
+        <div>
+
+            <div class="hero-number">
+                06 / PERSONAL
+            </div>
+
+            <h1>
+                HOBBIES<span>& INTERESTS.</span>
+            </h1>
+
+            <p class="hero-description">
+                The things I enjoy outside academics — creative pursuits,
+                sports, exploration, technology and continuous learning.
+            </p>
+
+        </div>
+
+
+        <div class="hero-side">
+
+            <div class="hero-side-label">
+                BEYOND THE CLASSROOM
+            </div>
+
+            <h2>
+                CREATE.<br>
+                EXPLORE.<br>
+                LEARN.
+            </h2>
+
+            <p>
+                My interests reflect the different ways I like to stay
+                creative, active, curious and connected with the world
+                around me.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         INTRO
+    ========================== -->
+
+    <section class="intro">
+
+        <div class="intro-label">
+            MY INTERESTS
+        </div>
+
+        <div class="intro-text">
+
+            <h2>
+                More than<br>
+                just academics.
+            </h2>
+
+            <p>
+                I enjoy exploring different interests that allow me to
+                express creativity, stay active, discover new places,
+                experiment with technology and continue learning.
+                These activities bring balance to my everyday life.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         HOBBIES
+    ========================== -->
+
+    <main class="hobbies">
+
+
+        <!-- =====================
+             CREATIVE
+        ====================== -->
+
+        <section class="category creative">
+
+            <div class="category-title">
+
+                <div class="category-number">
+                    01
+                </div>
+
+                <h2>
+                    CREATIVE<span>ENERGY.</span>
+                </h2>
+
+                <p>
+                    Creative activities that give me space to express
+                    ideas, experiment with visuals and enjoy artistic
+                    expression.
+                </p>
+
+            </div>
+
+
+            <div class="hobby-list">
+
+                <div class="hobby">
+                    <span class="hobby-number">01</span>
+                    <span class="hobby-name">Sketching & Drawing</span>
+                </div>
+
+                <div class="hobby">
+                    <span class="hobby-number">02</span>
+                    <span class="hobby-name">Painting</span>
+                </div>
+
+                <div class="hobby">
+                    <span class="hobby-number">03</span>
+                    <span class="hobby-name">Photography</span>
+                </div>
+
+                <div class="hobby">
+                    <span class="hobby-number">04</span>
+                    <span class="hobby-name">Dancing</span>
+                </div>
+
+                <div class="hobby">
+                    <span class="hobby-number">05</span>
+                    <span class="hobby-name">Music</span>
+                </div>
+
+                <div class="hobby">
+                    <span class="hobby-number">06</span>
+                    <span class="hobby-name">Designing</span>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================
+             SPORTS
+        ====================== -->
+
+        <section class="category sports">
+
+            <div class="category-title">
+
+                <div class="category-number">
+                    02
+                </div>
+
+                <h2>
+                    STAY<span>ACTIVE.</span>
+                </h2>
+
+                <p>
+                    Activities that keep me moving, energetic and connected
+                    with the outdoors.
+                </p>
+
+            </div>
+
+
+            <div class="hobby-list">
+
+                <div class="hobby">
+                    <span class="hobby-number">01</span>
+                    <span class="hobby-name">Volleyball</span>
+                </div>
+
+                <div class="hobby">
+                    <span class="hobby-number">02</span>
+                    <span class="hobby-name">Badminton</span>
+                </div>
+
+                <div class="hobby">
+                    <span class="hobby-number">03</span>
+                    <span class="hobby-name">Cycling</span>
+                </div>
+
+                <div class="hobby">
+                    <span class="hobby-number">04</span>
+                    <span class="hobby-name">Hiking</span>
+                </div>
+
+                <div class="hobby">
+                    <span class="hobby-number">05</span>
+                    <span class="hobby-name">Yoga</span>
+                </div>
+
+                <div class="hobby">
+                    <span class="hobby-number">06</span>
+                    <span class="hobby-name">Outdoor Games</span>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================
+             LIFESTYLE
+        ====================== -->
+
+        <section class="category lifestyle">
+
+            <div class="category-title">
+
+                <div class="category-number">
+                    03
+                </div>
+
+                <h2>
+                    EXPLORE<span>MORE.</span>
+                </h2>
+
+                <p>
+                    I enjoy discovering new environments, experiences,
+                    cultures and places whenever I get the opportunity.
+                </p>
+
+            </div>
+
+
+            <div class="hobby-list">
+
+                <div class="hobby">
+                    <span class="hobby-number">01</span>
+                    <span class="hobby-name">Traveling</span>
+                </div>
+
+                <div class="hobby">
+                    <span class="hobby-number">02</span>
+                    <span class="hobby-name">Exploring New Places</span>
+                </div>
+
+                <div class="hobby">
+                    <span class="hobby-number">03</span>
+                    <span class="hobby-name">Trying New Food</span>
+                </div>
+
+                <div class="hobby">
+                    <span class="hobby-number">04</span>
+                    <span class="hobby-name">Nature Exploration</span>
+                </div>
+
+                <div class="hobby">
+                    <span class="hobby-number">05</span>
+                    <span class="hobby-name">Road Trips</span>
+                </div>
+
+                <div class="hobby">
+                    <span class="hobby-number">06</span>
+                    <span class="hobby-name">Cultural Exploration</span>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================
+             TECH
+        ====================== -->
+
+        <section class="category tech">
+
+            <div class="category-title">
+
+                <div class="category-number">
+                    04
+                </div>
+
+                <h2>
+                    ALWAYS<span>CURIOUS.</span>
+                </h2>
+
+                <p>
+                    Technology is also something I enjoy exploring beyond
+                    regular academic coursework.
+                </p>
+
+            </div>
+
+
+            <div class="hobby-list">
+
+                <div class="hobby">
+                    <span class="hobby-number">01</span>
+                    <span class="hobby-name">Coding for Fun</span>
+                </div>
+
+                <div class="hobby">
+                    <span class="hobby-number">02</span>
+                    <span class="hobby-name">Exploring AI</span>
+                </div>
+
+                <div class="hobby">
+                    <span class="hobby-number">03</span>
+                    <span class="hobby-name">Learning New Technologies</span>
+                </div>
+
+                <div class="hobby">
+                    <span class="hobby-number">04</span>
+                    <span class="hobby-name">Building Small Experiments</span>
+                </div>
+
+                <div class="hobby">
+                    <span class="hobby-number">05</span>
+                    <span class="hobby-name">Exploring Data & Visualization</span>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================
+             PERSONAL GROWTH
+        ====================== -->
+
+        <section class="category growth">
+
+            <div class="category-title">
+
+                <div class="category-number">
+                    05
+                </div>
+
+                <h2>
+                    KEEP<span>GROWING.</span>
+                </h2>
+
+                <p>
+                    Learning doesn't stop with a syllabus. I enjoy
+                    discovering ideas and developing myself through
+                    different forms of learning.
+                </p>
+
+            </div>
+
+
+            <div class="hobby-list">
+
+                <div class="hobby">
+                    <span class="hobby-number">01</span>
+                    <span class="hobby-name">Reading</span>
+                </div>
+
+                <div class="hobby">
+                    <span class="hobby-number">02</span>
+                    <span class="hobby-name">Learning Languages</span>
+                </div>
+
+                <div class="hobby">
+                    <span class="hobby-number">03</span>
+                    <span class="hobby-name">Listening to Podcasts</span>
+                </div>
+
+                <div class="hobby">
+                    <span class="hobby-number">04</span>
+                    <span class="hobby-name">Watching Documentaries</span>
+                </div>
+
+                <div class="hobby">
+                    <span class="hobby-number">05</span>
+                    <span class="hobby-name">Self-Learning</span>
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- =========================
+         CLOSING
+    ========================== -->
+
+    <section class="closing">
+
+        <p>
+            A LITTLE BIT OF EVERYTHING
+        </p>
+
+        <h2>
+            CREATE.<br>
+            <span>EXPLORE.</span>
+            GROW.
+        </h2>
+
+    </section>
+
+
+    <!-- =========================
+         FOOTER
+    ========================== -->
+
+    <footer>
+
+        <span>
+            © 2026 Jayanti
+        </span>
+
+        <span>
+            B.Tech · Information Science & Engineering
+        </span>
+
+    </footer>
+
+</body>
+</html>
